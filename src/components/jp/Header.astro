@@ -1,12 +1,18 @@
 ---
+import SiteHeader from '../SiteHeader.astro';
 import SiteNavigation from './SiteNavigation.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const archived = Astro.url.pathname.startsWith(`${base}/jp/archive/`);
 ---
 
-<html lang="ja">
+{archived ? (
     <header class="ribbon">
         <div class="menu-line">
             <h1 class="blog-title"><a href="/MyPage/jp">Shawnの徒然</a></h1>
         </div>
         <SiteNavigation />
     </header>
-</html>
+) : (
+    <SiteHeader />
+)}

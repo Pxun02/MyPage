@@ -1,0 +1,2660 @@
+[
+    {
+        "id": "mathematics",
+        "name": "数学",
+        "entries": [
+            {
+                "field": "線型代数",
+                "title": "線型代数入門",
+                "author": "齋藤 正彦",
+                "year": "1966.0",
+                "language": "日本語",
+                "note": "東京大学出版会"
+            },
+            {
+                "title": "行列解析の基礎",
+                "author": "山本哲朗",
+                "year": "2019.0",
+                "language": "日本語",
+                "note": "SGC"
+            },
+            {
+                "title": "行列解析ノート",
+                "author": "山本哲朗",
+                "year": "2021.0",
+                "language": "日本語",
+                "note": "SGC"
+            },
+            {
+                "title": "幾何学的な線形代数",
+                "author": "戸田正人",
+                "year": "2021.0",
+                "language": "日本語",
+                "note": "SGC"
+            },
+            {
+                "field": "解析学",
+                "title": "解析入門Ⅰ",
+                "author": "杉浦 光夫",
+                "year": "1980.0",
+                "language": "日本語",
+                "note": "東京大学出版会"
+            },
+            {
+                "title": "解析入門Ⅱ",
+                "author": "杉浦 光夫",
+                "year": "1985.0",
+                "language": "日本語",
+                "note": "東京大学出版会"
+            },
+            {
+                "field": "代数学",
+                "title": "代数学１　群論入門",
+                "author": "雪江 明彦",
+                "year": "2010.0",
+                "language": "日本語",
+                "note": "日本評論社"
+            },
+            {
+                "title": "代数学２　環と体とガロア理論",
+                "author": "雪江 明彦",
+                "year": "2010.0",
+                "language": "日本語",
+                "note": "日本評論社"
+            },
+            {
+                "field": "リー代数",
+                "title": "Lie Algebras and Lie Groups",
+                "author": "Jean-Pierre Serre",
+                "year": "1992.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "表現論",
+                "title": "Linear Representations of Finite Groups",
+                "author": "Jean-Pierre Serre",
+                "year": "1977.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "モデル理論",
+                "title": "Model Theory : An Introduction",
+                "author": "David Marker",
+                "year": "2002.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "圏論",
+                "title": "Categories for the Working Mathematician",
+                "author": "Saunders Mac Lane",
+                "year": "1998.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "数理論理学",
+                "title": "Mathematical Logic",
+                "author": "Joseph R. Shoenfield",
+                "year": "2018.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Introduction to Mathematical Logic",
+                "author": "Elliot Mendelson",
+                "year": "2011.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Mathematical Logic",
+                "author": "Stephen Cole Kleene",
+                "year": "2002.0",
+                "language": "英語"
+            },
+            {
+                "title": "Abduction and Induction: Essays on Their Relation and Integration",
+                "author": "Peter A. Flach\nAntonis C. Kakas",
+                "year": "2000.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "実解析",
+                "title": "Real analysis : measure theory, integration, and Hilbert spaces",
+                "author": "Elias M. Stein\nRami Shakarchi",
+                "year": "2005.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Measure Theory",
+                "author": "Vladimir I. Bogachev",
+                "year": "2007.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "複素解析",
+                "title": "Complex analysis",
+                "author": "Elias M. Stein\nRami Shakarchi",
+                "year": "2003.0",
+                "language": "英語"
+            },
+            {
+                "field": "常微分方程式",
+                "title": "Solving Ordinary Differential Equations I: Nonstiff Problems",
+                "author": "Ernst Hairer\nSyvert P. Nørsett\nGerhard Wanner",
+                "year": "1993.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Solving Ordinary Differential Equations II: Stiff and Differential-Algebraic Problems",
+                "author": "Ernst Hairer\nGerhard Wanner",
+                "year": "1996.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Applied Differential Equations with Boundary Value Problems",
+                "author": "Vladimir Andreevich Dobrushkin",
+                "year": "2017.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "偏微分方程式",
+                "title": "Partial Differential Equations for Scientists and Engineers",
+                "author": "Stanley J. Farlow",
+                "year": "2012.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Introduction to Partial Differential Equations: A Computational Approach",
+                "author": "Aslak Tveito\nRagnar Winther",
+                "year": "2005.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "統計学基礎",
+                "title": "現代数理統計学",
+                "author": "竹村 彰通",
+                "year": "2020.0",
+                "language": "日本語",
+                "note": "学術図書出版社"
+            },
+            {
+                "field": "統計学習",
+                "title": "The elements of statistical learning : data mining, inference, and prediction",
+                "author": "Trevor Hastie\nRobert Tibshirani\nJerome H. Friedman",
+                "year": "2009.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "An Introduction to Statistical Learning: With Applications in R",
+                "author": "Gareth James\nDaniela Witten\nTrevor Hastie\nRovert Tibshirani",
+                "year": "2021.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "確率過程",
+                "title": "Basic Stochastic Processes: A Course Through Exercises",
+                "author": "Zdzisław Brzeźniak\nTomasz Zastawniak",
+                "year": "1999.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Brownian motion and stochastic calculus",
+                "author": "Ioannis Karatzas\nSteven E. Shreve",
+                "year": "1991.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Understanding Markov Chains: Examples and Applications",
+                "author": "Nicolas Privault",
+                "year": "2013.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "金融数学",
+                "title": "Stochastic calculus for finance 1, the binomial asset pricing model",
+                "author": "Steven E. Shreve",
+                "year": "2005.0",
+                "language": "英語"
+            },
+            {
+                "title": "Stochastic calculus for Finance II : continuous-time models",
+                "author": "Steven E. Shreve",
+                "year": "2004.0",
+                "language": "英語"
+            },
+            {
+                "field": "ベイズ統計",
+                "title": "Bayesian reasoning and machine learning",
+                "author": "David Barber",
+                "year": "2012.0",
+                "language": "英語"
+            },
+            {
+                "title": "Risk Assessment and Decision Analysis with Bayesian Networks",
+                "author": "Norman Fenton\nMarin Neil",
+                "year": "2019.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "Dempster-Shafer Theory",
+                "title": "Classic Works of the Dempster-Shafer Theory of Belief Functions",
+                "author": "Roland R. Yager\nLiping Liu",
+                "year": "2008.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "因果推論",
+                "title": "The book of why: The New Science of Cause and Effect.",
+                "author": "Judea Pearl",
+                "year": "2018.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Causality : models, reasoning, and inference",
+                "author": "Judea Pearl",
+                "year": "2000.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "つくりながら学ぶ! Pythonによる因果分析 ~因果推論・因果探索の実践入門",
+                "author": "小川雄太郎",
+                "year": "2020.0",
+                "language": "日本語",
+                "note": "マイナビ出版"
+            },
+            {
+                "field": "時系列解析",
+                "title": "非線形時系列解析の基礎理論",
+                "author": "平田　祥人\n陳　洛南\n合原　一幸",
+                "year": "2023.0",
+                "language": "日本語"
+            },
+            {
+                "field": "回帰解析",
+                "title": "Applied regression analysis",
+                "author": "Norman Richard Draper\nHarry Smith",
+                "year": "1998.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "モデリング",
+                "title": "Model Building in Mathematical Programming, 5th Edition",
+                "author": "H. Paul Williams",
+                "year": "2013.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "位相空間",
+                "title": "Basic Topology",
+                "author": "M. A. Armstrong",
+                "year": "1983.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "集合・位相入門",
+                "author": "松坂 和夫",
+                "language": "日本語",
+                "note": "岩波書店"
+            },
+            {
+                "field": "多様体",
+                "title": "Manifolds, Tensor Analysis, and Applications",
+                "author": "Ralph Abraham\nJerrold E. Marsden\nTudor Ratiu",
+                "year": "1988.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "多様体の基礎",
+                "author": "松本 幸夫",
+                "year": "1998.0",
+                "language": "日本語",
+                "note": "東京大学出版会"
+            },
+            {
+                "field": "位相幾何学",
+                "title": "Topology and Geometry",
+                "author": "Glen E. Bredon",
+                "year": "1993.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "代数的位相幾何学",
+                "title": "Elements Of Algebraic Topology",
+                "author": "James R. Munkres",
+                "year": "2018.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Differential Forms in Algebraic Topology",
+                "author": "Raoul Bott\nLoring W. Tu",
+                "year": "1982.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "微分幾何学",
+                "title": "Elementary Differential Geometry",
+                "author": "Andrew Pressley",
+                "year": "2010.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "計算幾何学",
+                "title": "Computational Geometry: Algorithms and Applications",
+                "author": "Mark Berg\nOtfried Cheong\nMarc Kreveld\nMark Overmars",
+                "year": "2008.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "A Short Course in Computational Geometry and Topology",
+                "author": "Herbert Edelsbrunner",
+                "year": "2014.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Computational Topology: An Introduction",
+                "author": "Herbert Edelsbrunner\nJohn Harer",
+                "year": "2010.0",
+                "language": "英語"
+            },
+            {
+                "field": "ネットワークフロー",
+                "title": "Network Flow Algorithms",
+                "author": "David P. Williamson",
+                "year": "2019.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Network Flows: Theory, Algorithms, and Applications",
+                "author": "Ravindra Ahuja\nThomas Magnanti\nJames Orlin",
+                "year": "1993.0",
+                "language": "英語"
+            },
+            {
+                "title": "Networks, Crowds, and Markets",
+                "author": "David Easley\nJon Kleinberg",
+                "year": "2010.0",
+                "language": "英語"
+            },
+            {
+                "field": "グラフ理論",
+                "title": "GRAPH THEORY\nWITH APPLICATIONS",
+                "author": "J. A. Bondy\nU. S. R. Murty",
+                "year": "1976.0",
+                "language": "英語"
+            },
+            {
+                "title": "Introduction to Graph Theory",
+                "author": "Douglas B. West",
+                "year": "2000.0",
+                "language": "英語"
+            },
+            {
+                "title": "Random graphs and networks : a first course",
+                "author": "Alan Frieze\nMichał Karoński",
+                "year": "2023.0",
+                "language": "英語",
+                "note": "Cambridge University Press"
+            },
+            {
+                "title": "Modern Discrete Probability: An Essential Toolkit",
+                "author": "Sebastien Roch",
+                "year": "2024.0",
+                "language": "英語",
+                "note": "Cambridge University Press"
+            },
+            {
+                "title": "スペクトルグラフ理論: 線形代数からの理解を目指して",
+                "author": "吉田 悠一",
+                "year": "2024.0",
+                "language": "日本語",
+                "note": "SGC"
+            },
+            {
+                "title": "A brief introduction to Spectral Graph Theory",
+                "author": "Bogdan Nica",
+                "year": "2016.0",
+                "language": "英語",
+                "note": "arXiv",
+                "noteUrl": "https://arxiv.org/abs/1609.08072"
+            },
+            {
+                "field": "代数的グラフ理論",
+                "title": "Algebraic Graph Theory",
+                "author": "Chris Godsil\nGordon Royle",
+                "year": "2001.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "組合せ論",
+                "title": "Course in Combinatorics",
+                "author": "J. H. van Lint\nR. M. Wilson",
+                "year": "2001.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "組合せ最適化",
+                "title": "Combinatorial Optimization: Theory and Algorithms",
+                "author": "Bernhard Korte\nJens Vygen",
+                "year": "2008.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "組合せゲーム理論",
+                "title": "組合せゲーム理論の世界",
+                "author": "安福 智明\n坂井 公\n末續 鴻輝 ",
+                "year": "2024.0",
+                "language": "日本語",
+                "note": "共立出版"
+            },
+            {
+                "field": "ゲーム理論",
+                "title": "Game Theory for Applied Economists",
+                "author": "Robert S. Gibbons",
+                "year": "2010.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Theory of games and economic behavior ",
+                "author": "John von Neumann\nOskar Morgenstern",
+                "year": "1944.0",
+                "language": "英語"
+            },
+            {
+                "title": "Algorithmic Game Theory",
+                "author": "Noam Nisan\nTim Roughgarden\nEva Tardos\nVijay V. Vazirani",
+                "year": "2011.0",
+                "language": "英語",
+                "note": "Cambridge University Press"
+            },
+            {
+                "title": "Game Theory for Applied Economists",
+                "author": "Robert Gibbons",
+                "year": "1992.0",
+                "language": "英語"
+            },
+            {
+                "field": "暗号理論",
+                "title": "Cryptography : theory and practice",
+                "author": "Douglas Robert Stinson",
+                "year": "2006.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "計算理論",
+                "title": "コンピュータと数学",
+                "author": "高橋 正子",
+                "year": "2016.0",
+                "language": "日本語",
+                "note": "朝倉書店"
+            },
+            {
+                "field": "数値計算",
+                "title": "Juliaで始める数値計算入門",
+                "author": "永井 佑紀",
+                "year": "2024.0",
+                "language": "日本語",
+                "note": "技術評論社"
+            },
+            {
+                "field": "線形計画法",
+                "title": "Linear Programming: Foundations and Extensions",
+                "author": "Robert J. Vanderbei",
+                "year": "2020.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "非線形計画法",
+                "title": "Nonlinear programming : theory and algorithms",
+                "author": "Mokhtar S. Bazaraa\nHanif D. Sherali\nC. M. Shetty",
+                "year": "2006.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "数理最適化",
+                "title": "しっかり学ぶ数理最適化 モデルからアルゴリズムまで",
+                "author": "梅谷 俊治",
+                "year": "2020.0",
+                "language": "日本語",
+                "note": "講談社"
+            },
+            {
+                "title": "Pythonではじめる数理最適化: ケーススタディでモデリングのスキルを身につけよう",
+                "author": "岩永二郎\n石原響太\n西村直樹\n田中一樹",
+                "year": "2021.0",
+                "language": "日本語",
+                "note": "オーム社"
+            },
+            {
+                "title": "Algorithms for Optimization",
+                "author": "Mykel J. Kochenderfer\nTim A. Wheeler",
+                "year": "2019.0",
+                "language": "英語",
+                "note": "MIT Press"
+            },
+            {
+                "title": "Introduction to probability models",
+                "author": "Sheldon M. Ross",
+                "year": "2010.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            }
+        ]
+    },
+    {
+        "id": "physics",
+        "name": "物理学",
+        "entries": [
+            {
+                "field": "概論",
+                "title": "物理学の理論的系譜　－全分野を3系列に分けそれらの相互連関を論ずる",
+                "author": "菅野礼司\n南原律子",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "吉岡書店"
+            },
+            {
+                "field": "解析力学",
+                "title": "Foundations of Mechanics",
+                "author": "Ralph Abraham ",
+                "year": "1994.0",
+                "language": "英語"
+            },
+            {
+                "title": "Structure of Dynamical Systems: A Symplectic View of Physics",
+                "author": "J.M. Souriau",
+                "year": "1997.0",
+                "language": "英語"
+            },
+            {
+                "field": "電磁気学",
+                "title": "理論電磁気学",
+                "author": "砂川 重信",
+                "year": "1999.0",
+                "language": "日本語",
+                "note": "紀伊國屋書店"
+            },
+            {
+                "field": "熱力学",
+                "title": "Modern Thermodynamics: From Heat Engines to Dissipative Structures.",
+                "author": "Dilip Kondepudi\nIlya Prigogine",
+                "year": "2014.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "物理学講義 熱力学",
+                "author": "松下 貢",
+                "year": "2009.0",
+                "language": "日本語",
+                "note": "裳華房"
+            },
+            {
+                "field": "統計力学",
+                "title": "Statistical Physics Part I",
+                "author": "Lev Davidovich Landau\nE. M. Lifshitz\nL. P. Pitaevskii\nJ. B. Sykes\nM. J. Kearsley",
+                "year": "1980.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Statistical Physics Part 2, Theory of Condensed State",
+                "author": "E. M. Lifshitz\nL. P. Pitaevskii\nJ. B. Sykes\nM. J. Kearsley",
+                "year": "1995.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "非平衡熱力学",
+                "title": "Elements of Nonequilibrium Statistical Mechanics",
+                "author": "V. Balakrishnan",
+                "year": "2021.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Non-equilibrium thermodynamics and statistical mechanics : foundations and applications",
+                "author": "Phil Attard",
+                "year": "2013.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "量子力学",
+                "title": "Lectures on quantum mechanics",
+                "author": "Steven Weinberg",
+                "year": "2015.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Quantum Mechanics: concepts and applications",
+                "author": "Nouredine Zettili",
+                "year": "2009.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Lectures on quantum mechanics",
+                "author": "Berthold-Georg Englert",
+                "year": "2006.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Quantum physics of atoms, molecules, solids, nuclei, and particles ",
+                "author": "R Eisberg",
+                "year": "1985.0",
+                "language": "英語"
+            },
+            {
+                "title": "量子論",
+                "author": "小出 昭一郎",
+                "year": "1990.0",
+                "language": "日本語",
+                "note": "裳華房"
+            },
+            {
+                "title": "量子力学",
+                "author": "小出 昭一郎",
+                "year": "1990.0",
+                "language": "日本語",
+                "note": "裳華房"
+            },
+            {
+                "title": "量子技術入門",
+                "author": "長田 有登\nやまざき れきしゅう\n野口 篤史",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "東京大学出版会"
+            },
+            {
+                "field": "開放量子系",
+                "title": "Decoherence: and the Quantum-To-Classical Transition",
+                "author": "Maximilian Schlosshauer",
+                "year": "2007.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Lecture notes on the theory of open quantum systems",
+                "author": "Daniel A. Lidar",
+                "year": "2019.0",
+                "language": "英語",
+                "note": "arXiv",
+                "noteUrl": "https://arxiv.org/abs/1902.00967"
+            },
+            {
+                "field": "QFT",
+                "title": "An introduction to quantum field theory",
+                "author": "Michael Edward Peskin",
+                "year": "2018.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "量子ウォーク",
+                "title": "Quantum Walks and Search Algorithms",
+                "author": "Renato Portugal",
+                "year": "2018.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "複雑ネットワーク",
+                "title": "Network Science",
+                "recommended": true,
+                "author": "Albert-László Barabási",
+                "language": "英語",
+                "note": "https://networksciencebook.com/",
+                "noteUrl": "https://networksciencebook.com/"
+            },
+            {
+                "title": "Information and Self-Organization: A Macroscopic Approach to Complex Systems",
+                "author": "Hermann Haken",
+                "year": "2006.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "情報理論",
+                "title": "Elements of information theory",
+                "recommended": true,
+                "author": "Thomas M. Cover\nJoy A. Thomas",
+                "year": "2006.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Entropy and diversity\nThe axiomatic approach",
+                "author": "Tom Leinster",
+                "year": "2020.0",
+                "language": "英語",
+                "note": "arXiv",
+                "noteUrl": "https://arxiv.org/abs/2012.02113"
+            },
+            {
+                "field": "ネットワーク符号化",
+                "title": "Network coding : an introduction",
+                "author": "Desmond Sui Lun",
+                "year": "2008.0",
+                "language": "英語"
+            },
+            {
+                "title": "Information and Coding Theory",
+                "author": "Gareth A. Jones\nJones J. Mary",
+                "year": "2000.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Information theory and network coding\n",
+                "author": "Raymond W. Yeung",
+                "year": "2008.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "量子情報",
+                "title": "Qiskit",
+                "recommended": true,
+                "author": "IBM",
+                "language": "英語",
+                "note": "https://www.ibm.com/quantum/qiskit",
+                "noteUrl": "https://www.ibm.com/quantum/qiskit"
+            },
+            {
+                "title": "Quantum Computation and Quantum Information",
+                "recommended": true,
+                "author": "Michael Nielsen\nIssac Chuang",
+                "year": "2010.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Quantum Information Theory",
+                "author": "Mark Wilde",
+                "year": "2013.0",
+                "language": "英語"
+            },
+            {
+                "title": "量子情報科学入門",
+                "author": "石坂 智\n小川 朋宏\n河内 亮周\n木村 元\n林 正人",
+                "year": "2012.0",
+                "language": "日本語",
+                "note": "共立出版"
+            },
+            {
+                "field": "カオス理論",
+                "title": "Chaos: An Introduction to Dynamical Systems\n",
+                "author": "Kathleen T. Alligood\nTim D. Sauer\nJames A. Yorke",
+                "year": "1997.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Nonlinear Dynamics and Chaos : With Applications to Physics, Biology, Chemistry, and Engineering",
+                "author": "Steven H. Storogatz",
+                "year": "2018.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "数理物理学",
+                "title": "Geometry and Physics",
+                "author": "Jurgen Jost",
+                "year": "2009.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "The Geometry of Minkowski Spacetime: An Introduction to the Mathematics of the Special Theory of Relativity",
+                "author": "Gregory L Naber",
+                "year": "2012.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Semi-Riemannian geometry : the mathematical language of general relativity",
+                "author": "Stephen C. Newman",
+                "year": "2019.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "テンソルネットワーク",
+                "title": "テンソルネットワーク入門",
+                "author": "西野 友年",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "講談社"
+            }
+        ]
+    },
+    {
+        "id": "evolution",
+        "name": "進化論等",
+        "entries": [
+            {
+                "field": "進化論",
+                "title": "The Origin of Species",
+                "author": "Charles Darwin",
+                "year": "1925.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "The Selfish Gene",
+                "author": "Richard Dawkins",
+                "year": "2016.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Cultural evolution : how Darwinian theory can explain human culture and synthesize the social sciences",
+                "author": "Mesoudi Alex",
+                "year": "2011.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Learning Strategies and Cultural Evolution during the Palaeolithic",
+                "author": "Mesoudi Alex\nKenichi Aoki",
+                "year": "2015.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "進化の教科書",
+                "author": "カール・ジンマー\nダグラス.J・エムレン\n更科 功\n石川 牧子\n国友 良樹",
+                "year": "2016.0",
+                "language": "日本語",
+                "note": "講談社ブルーバックス"
+            },
+            {
+                "field": "進化ゲーム理論",
+                "title": "Evolutionary game theory",
+                "author": "Jorgen W. Weibull",
+                "year": "1995.0",
+                "language": "英語"
+            },
+            {
+                "title": "Fundamentals of evolutionary game theory and its applications",
+                "author": "Jun Tanimoto",
+                "year": "2015.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Evolutionary game theory, natural selection, and Darwinian dynamics",
+                "author": "Thomas L. Vincent\nJoel Steven Brown",
+                "year": "2005.0",
+                "language": "英語"
+            },
+            {
+                "title": "Population games and evolutionary dynamics",
+                "author": "William H. Sandholm",
+                "year": "2010.0",
+                "language": "英語"
+            },
+            {
+                "title": "Evolutionary games and population dynamics",
+                "author": "Josef Hofbauer\nKarl Sigmund",
+                "year": "1998.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "最後通牒ゲームの謎 ◇進化心理学からみた行動ゲーム理論入門",
+                "author": "小林佳世子",
+                "year": "2021.0",
+                "language": "日本語",
+                "note": "日本評論社"
+            },
+            {
+                "title": "進化と人間行動",
+                "author": "長谷川 寿一\n長谷川 眞理子\n大槻 久",
+                "year": "2022.0",
+                "language": "日本語",
+                "note": "東京大学出版会"
+            },
+            {
+                "field": "集団遺伝学",
+                "title": "POPULATION AND\nQUANTITATIVE\nGENETICS",
+                "author": "Graham Coop",
+                "year": "2020.0",
+                "language": "英語",
+                "note": "https://cooplab.github.io/popgen-notes/",
+                "noteUrl": "https://cooplab.github.io/popgen-notes/"
+            }
+        ]
+    },
+    {
+        "id": "computing",
+        "name": "CS・CE・DS",
+        "entries": [
+            {
+                "field": "組み込み",
+                "title": "Computers as Components : principles of embedded computing system design",
+                "author": "Marilyn Wolf",
+                "year": "2022.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "進化的計算",
+                "title": "Introduction to Evolutionary Computing",
+                "author": "A.E. Eiben\nJ.E. Smith",
+                "year": "2015.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "プログラミング言語",
+                "title": "Programming language concepts",
+                "author": "Peter Sestoft",
+                "year": "2017.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "形式言語",
+                "title": "The formal semantics of programming languages : an introduction",
+                "author": "Glynn Winskel",
+                "year": "1993.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "計算言語学",
+                "title": "The Oxford handbook of computational linguistics",
+                "author": "Ruslan Mitkov",
+                "year": "2004.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "計算理論",
+                "title": "Introduction to the theory of computation",
+                "author": "Michael Sipser",
+                "year": "2013.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "セキュリティ",
+                "title": "Making sense of cybersecurity",
+                "author": "Thomas Kranz\nNaz Markuta",
+                "year": "2022.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "ブロックチェーン",
+                "title": "Mastering Bitcoin : programming the open blockchain",
+                "author": "Andreas M. Antonopoulos",
+                "year": "2017.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "HCI",
+                "title": "Designing the User Interface: Strategies for Effective Human-Computer Interaction",
+                "author": "Ben Shneiderman\nMaxine Cohen\nNiklas Elmqvist\nSteven M. Jacobs\nCatherine Plaisant",
+                "year": "2017.0",
+                "language": "英語"
+            },
+            {
+                "title": "Designing with the Mind in Mind: Simple Guide to Understanding User Interface Design Guidelines",
+                "author": "Jeff Johnson",
+                "year": "2014.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "画像処理",
+                "title": "Digital Image Processing: PIKS Scientific Inside",
+                "author": "William K. Pratt",
+                "year": "2007.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Image and video compression for multimedia engineering : fundamentals, algorithms, and standards",
+                "author": "Yun Q. Shi\nHuifang Sun",
+                "year": "2008.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "機械学習",
+                "title": "Pattern Recognition and Machine Learning (PRML)",
+                "recommended": true,
+                "author": "Christopher M. Bishop",
+                "year": "2006.0",
+                "language": "英語"
+            },
+            {
+                "title": "Probabilistic Machine Learning: An Introduction",
+                "author": "Kevin Patrick Murphy",
+                "year": "2022.0",
+                "language": "英語",
+                "note": "MIT Press"
+            },
+            {
+                "field": "パターン認識",
+                "title": "Pattern Classification",
+                "author": "Richard O. Duda\nPeter E. Hart\nDavid G. Stork",
+                "year": "2012.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "データマイニング",
+                "title": "Data mining: concepts and techniques",
+                "author": "Jiawei Han\nMicheline Kamber\nJian Pei",
+                "year": "2012.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "深層学習",
+                "title": "Dive into Deep Learning",
+                "recommended": true,
+                "author": "Aston Zhang\nZachary C. Lipton\nMu Li\nAlexander J. Smola",
+                "language": "英語",
+                "note": "https://d2l.ai/",
+                "noteUrl": "https://d2l.ai/"
+            },
+            {
+                "title": "Deep Learning",
+                "recommended": true,
+                "author": "Ian Goodfellow\nYoshua Bengio\nAaron Courville",
+                "year": "2016.0",
+                "language": "英語"
+            },
+            {
+                "title": "Fundamentals of Deep Learning: Designing Next-Generation Machine Intelligence Algorithms",
+                "author": "Nikhil Buduma\nNicholas Locascio",
+                "year": "2017.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Understanding Deep Learning",
+                "author": "Simon J.D. Prince",
+                "language": "英語",
+                "note": "https://udlbook.github.io/udlbook/",
+                "noteUrl": "https://udlbook.github.io/udlbook/"
+            },
+            {
+                "field": "強化学習",
+                "title": "Reinforcement Learning",
+                "author": "Richard S. Sutton",
+                "year": "1992.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "CV",
+                "title": "Computer Vision: Algorithms and Applications",
+                "author": "Richard Szeliski",
+                "year": "2022.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "GNN",
+                "title": "Introduction to Graph Neural Networks",
+                "author": "Zhiyuan Liu\nJie Zhou",
+                "year": "2020.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "AI",
+                "title": "Artificial intelligence : a modern approach",
+                "author": "Stuart Jonathan Russell\nPeter Norvig",
+                "year": "2021.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "NLP",
+                "title": "Speech and Language Processing",
+                "author": "Dan Jurafsky\nJames H. Martin",
+                "language": "英語"
+            },
+            {
+                "field": "統計分析",
+                "title": "A Handbook of Statistical Analyses Using R",
+                "author": "Brian S. Everitt\nTorsten Hothorn",
+                "year": "2010.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Using R and RStudio for Data Management, Statistical Analysis, and Graphics",
+                "author": "Nicholas J. Horton\nKen Kleinman",
+                "year": "2015.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "DS",
+                "title": "前処理大全[データ分析のためのSQL/R/Python実践テクニック] ",
+                "author": "本橋 智光",
+                "year": "2018.0",
+                "language": "日本語",
+                "note": "技術評論社"
+            },
+            {
+                "title": "東京大学　数理・情報教育研究センター　数理・データサイエンス関連教材",
+                "language": "日本語",
+                "note": "http://www.mi.u-tokyo.ac.jp/teaching_material.html",
+                "noteUrl": "http://www.mi.u-tokyo.ac.jp/teaching_material.html"
+            },
+            {
+                "title": "ごちきか",
+                "author": "NTTコミュニケーションズ イノベーションセンター",
+                "language": "日本語",
+                "note": "https://gochikika.ntt.com/index.html",
+                "noteUrl": "https://gochikika.ntt.com/index.html"
+            },
+            {
+                "title": "Geometric and Topological Data Reduction\n– A Mathematical Introduction to Data Analysis",
+                "author": "Yuan Yao",
+                "year": "2010.0",
+                "language": "英語",
+                "note": "https://github.com/yao-lab/yao-lab.github.io/blob/master/book_datasci.pdf",
+                "noteUrl": "https://github.com/yao-lab/yao-lab.github.io/blob/master/book_datasci.pdf"
+            },
+            {
+                "title": "High-dimensional probability : an introduction with applications in data science",
+                "author": "Roman Vershynin",
+                "year": "2019.0",
+                "language": "英語",
+                "note": "https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-book.html",
+                "noteUrl": "https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-book.html"
+            },
+            {
+                "field": "意思決定",
+                "title": "Algorithms for Decision Making",
+                "author": "Mykel J. Kochenderfer\nTim A. Wheeler\nKyle H. Wray",
+                "year": "2022.0",
+                "language": "英語",
+                "note": "MIT Press"
+            },
+            {
+                "field": "人工生命",
+                "title": "作って動かすALife ―実装を通した人工生命モデル理論入門",
+                "author": "岡 瑞起\n池上 高志\nドミニク チェン\n青木 竜太\n丸山 典宏",
+                "year": "2018.0",
+                "language": "日本語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "Multi-Agent-Systems",
+                "title": "Multiagent Systems: Algorithmic, Game-Theoretic, and Logical Foundations",
+                "author": "Yoav, Shoham\nKevin Leyton-Brown",
+                "year": "2008.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            }
+        ]
+    },
+    {
+        "id": "engineering",
+        "name": "工学",
+        "entries": [
+            {
+                "field": "制御工学",
+                "title": "Model predictive control",
+                "author": "E. F. Camacho\nCarlos Bordons",
+                "year": "2007.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Computer-controlled systems : theory and design",
+                "author": "Karl Johan Astrom\nBjorn Wittenmark",
+                "year": "2011.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Linear system theory and design",
+                "author": "Chi-Tsong Chen",
+                "year": "2013.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "制御基礎理論",
+                "author": "中野 道雄\n美多 勉",
+                "year": "2014.0",
+                "language": "日本語",
+                "note": "コロナ社"
+            },
+            {
+                "field": "信号解析",
+                "title": "Schaum's outline of theory and problems of signals and systems",
+                "author": "Hwei Piao Hsu",
+                "year": "1995.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "よくわかる信号処理",
+                "author": "浜田 望",
+                "year": "1995.0",
+                "language": "日本語",
+                "note": "オーム社"
+            },
+            {
+                "title": "Signals and Systems",
+                "author": "Alan V. Oppenheim",
+                "year": "2011.0",
+                "language": "英語",
+                "note": "MIT OCW",
+                "noteUrl": "https://ocw.mit.edu/courses/res-6-007-signals-and-systems-spring-2011/"
+            },
+            {
+                "field": "アナログ回路",
+                "title": "電気回路論",
+                "author": "平山 博\n大附 辰夫",
+                "year": "2008.0",
+                "language": "日本語",
+                "note": "電気学会"
+            }
+        ]
+    },
+    {
+        "id": "economics-finance",
+        "name": "経済学・ファイナンス",
+        "entries": [
+            {
+                "field": "マクロ経済学",
+                "title": "Principles of Macroeconomics",
+                "author": "Karl E. Case\nRay C. Fair\nSharon M. Oster",
+                "year": "2020.0",
+                "language": "英語"
+            },
+            {
+                "field": "ミクロ経済学",
+                "title": "Principles of Microeconomics",
+                "author": "N. Gregory Mankiew",
+                "year": "2004.0",
+                "language": "英語"
+            },
+            {
+                "title": "Welfare Economics: Towards a More Complete Analysis.",
+                "author": "Yew-Kwang Ng",
+                "year": "2003.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "計量経済学",
+                "title": "Introductory Econometrics: A Modern Approach",
+                "author": "Jeffrey M. Wooldridge",
+                "year": "2020.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Econometric Analysis of Panel Data",
+                "author": "Badi H. Baltagi",
+                "year": "2021.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "行動経済学",
+                "title": "Nudge",
+                "author": "Richard H. Thaler",
+                "year": "2021.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Misbehaving: The Making of Behavioral Economics",
+                "author": "Richard H. Thaler",
+                "year": "2017.0",
+                "language": "英語"
+            },
+            {
+                "title": "Thinking, Fast and Slow",
+                "author": "Daniel Kahneman",
+                "year": "2011.0",
+                "language": "英語"
+            },
+            {
+                "field": "投資",
+                "title": "Warren Buffett and the Interpretation of Financial Statements",
+                "author": "Buffet Mary\nClark David\nWhite Karen",
+                "year": "2008.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Stock investing for dummies",
+                "author": "Paul Mladjenovic",
+                "year": "2013.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Technical Analysis For Dummies",
+                "author": "Barbara Rockefeller",
+                "year": "2014.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "投資家のための金融マーケット予測ハンドブック",
+                "author": "三井住友信託銀行マーケット事業",
+                "year": "2020.0",
+                "language": "日本語",
+                "note": "NHK出版"
+            },
+            {
+                "field": "会計",
+                "title": "Accounting for non-accountants",
+                "author": "Graham Mott",
+                "year": "2008.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "MBAバリュエーション",
+                "author": "森生 明",
+                "year": "2001.0",
+                "language": "日本語"
+            },
+            {
+                "title": "図解「財務3表のつながり」でわかる会計の基本",
+                "author": "國貞 克則",
+                "year": "2014.0",
+                "language": "日本語",
+                "note": "ダイヤモンド社"
+            },
+            {
+                "title": "企業買収の実務プロセス",
+                "author": "木俣貴光",
+                "year": "2021.0",
+                "language": "日本語",
+                "note": "中央経済社"
+            },
+            {
+                "title": "グローバルMBAアカウンティング",
+                "author": "グロービス経営大学院",
+                "year": "2022.0",
+                "language": "日本語",
+                "note": "ダイヤモンド社"
+            },
+            {
+                "title": "道具としてのファイナンス",
+                "author": "石野 雄一",
+                "year": "2022.0",
+                "language": "日本語",
+                "note": "日本実業出版社"
+            }
+        ]
+    },
+    {
+        "id": "philosophy",
+        "name": "哲学",
+        "entries": [
+            {
+                "field": "ブックマーク",
+                "title": "分析哲学　主要ブックガイド",
+                "language": "日本語",
+                "note": "https://www.keisoshobo.co.jp/files/bookguide/booksguide.pdf",
+                "noteUrl": "https://www.keisoshobo.co.jp/files/bookguide/booksguide.pdf"
+            },
+            {
+                "field": "哲学全般",
+                "title": "Stanford Encyclopedia of Philosophy",
+                "note": "https://plato.stanford.edu/",
+                "noteUrl": "https://plato.stanford.edu/"
+            },
+            {
+                "title": "社会科学の哲学入門",
+                "author": "吉田敬",
+                "year": "2021.0",
+                "language": "日本語",
+                "note": "勁草書房"
+            },
+            {
+                "field": "言語哲学",
+                "title": "Philosophy of language: a contemporary introduction",
+                "author": "William G. Lycan",
+                "year": "2008.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Philosophy of Language",
+                "author": "William G. Lycan",
+                "year": "2012.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Principia mathematica",
+                "author": "Alfred North Whitehead\nBertland Russell",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "論理哲学論考",
+                "author": "ヴィトゲンシュタイン",
+                "year": "1921.0",
+                "language": "日本語"
+            },
+            {
+                "title": "哲学探究",
+                "author": "ヴィトゲンシュタイン",
+                "year": "1953.0",
+                "language": "日本語"
+            },
+            {
+                "title": "クワイン",
+                "author": "丹治信春",
+                "year": "2010.0",
+                "language": "日本語",
+                "note": "平凡社"
+            },
+            {
+                "field": "大陸哲学",
+                "title": "Totality and Infinity: An Essay on Exteriority",
+                "author": "Emmanuel Levinas",
+                "year": "1979.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "情報哲学",
+                "title": "What is the Philosophy of Information?",
+                "author": "Luciano Floridi",
+                "year": "2002.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            }
+        ]
+    },
+    {
+        "id": "other",
+        "name": "その他",
+        "entries": [
+            {
+                "field": "認知科学",
+                "title": "Computational Cognitive Modeling and Linguistic Theory",
+                "author": "Adrian Brasoveanu\nJakub Dotlačil",
+                "year": "2020.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Cognitive Semantics of Artificial Intelligence: A New Perspective",
+                "author": "Alexander Raikov",
+                "year": "2021.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Ten lectures on cognitive semantics",
+                "author": "Leonard Talmy",
+                "year": "2018.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Autopoiesis and Cognition: The Realization of the Living",
+                "author": "Humberto R. Maturana\nFrancisco J. Varela",
+                "year": "1980.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Knowledge Production in Organizations: A Processual Autopoietic View",
+                "author": "Kaj U. Koshiknen",
+                "year": "2013.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "The predictive mind",
+                "author": "Jakob Hohwy",
+                "year": "2014.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "脳は世界をどう見ているのか: 知能の謎を解く「1000の脳」理論",
+                "author": "Jeff Hawkins\n大田直子",
+                "year": "2022.0",
+                "language": "日本語",
+                "note": "早川書房"
+            },
+            {
+                "title": "脳のなかの自己と他者\n―身体性・社会性の認知脳科学と哲学―",
+                "author": "嶋田 総太郎",
+                "year": "2019.0",
+                "language": "日本語",
+                "note": "共立出版"
+            },
+            {
+                "title": "信号、記号、そして言語へ\n―コミュニケーションが紡ぐ意味の体系―",
+                "author": "佐治 伸郎",
+                "year": "2020.0",
+                "language": "日本語",
+                "note": "共立出版"
+            },
+            {
+                "title": "心を知るための人工知能\n―認知科学としての記号創発ロボティクス―",
+                "author": "谷口 忠大",
+                "year": "2020.0",
+                "language": "日本語",
+                "note": "共立出版"
+            },
+            {
+                "field": "認知言語学",
+                "title": "Ten lectures on the basics of cognitive grammar",
+                "author": "Ronald W. Langacker",
+                "year": "2017.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Cognitive grammar: a basic introduction",
+                "author": "Ronald W. Langacker",
+                "year": "2008.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "The Oxford handbook of applied linguistics",
+                "author": "Robert B. Kaplan",
+                "year": "2010.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "神経科学",
+                "title": "Principles of Neural Science",
+                "author": "Eric Kandel\nJames Schwartz\nThomas Jessell\nSteven Siegelbaum\nA.J. Hudspeth"
+            },
+            {
+                "title": "メカ屋のための脳科学入門-脳をリバースエンジニアリングする",
+                "author": "高橋 宏知",
+                "year": "2016.0",
+                "language": "日本語",
+                "note": "日刊工業新聞社"
+            },
+            {
+                "title": "続 メカ屋のための脳科学入門-記憶・学習/意識 編",
+                "author": "高橋 宏知",
+                "year": "2017.0",
+                "language": "日本語",
+                "note": "日刊工業新聞社"
+            },
+            {
+                "title": "初めての神経回路シミュレーション",
+                "author": "山﨑 匡\n五十嵐 潤",
+                "year": "2021.0",
+                "language": "日本語",
+                "note": "森北出版"
+            },
+            {
+                "field": "社会ネットワーク",
+                "title": "Complex social networks",
+                "author": "Fernando Vega-REdondo",
+                "year": "2007.0",
+                "language": "英語"
+            },
+            {
+                "field": "心理学",
+                "title": "認知心理学",
+                "author": "有斐閣",
+                "year": "2010.0",
+                "language": "日本語"
+            },
+            {
+                "title": "社会心理学",
+                "author": "有斐閣",
+                "year": "2019.0",
+                "language": "日本語"
+            },
+            {
+                "title": "心理学",
+                "author": "有斐閣",
+                "year": "2004.0",
+                "language": "日本語"
+            }
+        ]
+    },
+    {
+        "id": "classics",
+        "name": "読み物（古典）",
+        "entries": [
+            {
+                "title": "Meditations",
+                "author": "Marcus Aurelius",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "Essays",
+                "author": "Michel de Montaigne",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "天文対話",
+                "author": "ガリレオ・ガリレイ"
+            },
+            {
+                "title": "新科学対話",
+                "author": "ガリレオ・ガリレイ"
+            },
+            {
+                "title": "幸福論",
+                "author": "ヒルティ"
+            },
+            {
+                "title": "歴史",
+                "author": "ヘロドトス"
+            },
+            {
+                "title": "知性改善論",
+                "author": "スピノザ"
+            },
+            {
+                "title": "読史余論",
+                "author": "新井白石",
+                "language": "日本語",
+                "note": "国会図書館",
+                "noteUrl": "https://dl.ndl.go.jp/info:ndljp/pid/1184418"
+            },
+            {
+                "title": "日本外史",
+                "author": "頼山陽",
+                "language": "日本語",
+                "note": "国会図書館",
+                "noteUrl": "https://dl.ndl.go.jp/info:ndljp/pid/1899551"
+            },
+            {
+                "title": "蘭学事始",
+                "author": "杉田玄白",
+                "language": "日本語",
+                "note": "国会図書館",
+                "noteUrl": "https://dl.ndl.go.jp/info:ndljp/pid/826051"
+            },
+            {
+                "title": "神皇正統記",
+                "author": "北畠親房"
+            },
+            {
+                "title": "愚管抄",
+                "author": "慈円"
+            },
+            {
+                "title": "枕草子",
+                "author": "清少納言"
+            },
+            {
+                "title": "徒然草",
+                "author": "吉田兼好"
+            },
+            {
+                "title": "方丈記",
+                "author": "鴨長明",
+                "language": "日本語",
+                "note": "青空文庫",
+                "noteUrl": "https://www.aozora.gr.jp/cards/000196/files/975_15935.html"
+            },
+            {
+                "title": "風姿花伝",
+                "author": "世阿弥"
+            },
+            {
+                "title": "古事記",
+                "language": "日本語",
+                "note": "青空文庫",
+                "noteUrl": "https://www.aozora.gr.jp/cards/001518/files/51732_44768.html"
+            },
+            {
+                "title": "日本書紀"
+            },
+            {
+                "title": "先祖の話",
+                "author": "柳田國男"
+            },
+            {
+                "title": "史記",
+                "author": "司馬遷"
+            },
+            {
+                "title": "善の研究",
+                "author": "西田幾多郎",
+                "language": "日本語",
+                "note": "青空文庫",
+                "noteUrl": "https://www.aozora.gr.jp/cards/000182/files/946_74853.html"
+            },
+            {
+                "title": "省察",
+                "author": "デカルト",
+                "language": "日本語",
+                "note": "青空文庫",
+                "noteUrl": "https://www.aozora.gr.jp/cards/001029/files/4730_58083.html"
+            },
+            {
+                "title": "学問のすゝめ",
+                "author": "福沢諭吉",
+                "language": "日本語",
+                "note": "青空文庫",
+                "noteUrl": "https://www.aozora.gr.jp/cards/000296/files/47061_29420.html"
+            },
+            {
+                "title": "科学と仮説",
+                "author": "ポアンカレ"
+            },
+            {
+                "title": "ツァラトゥストラかく語りき",
+                "author": "ニーチェ"
+            },
+            {
+                "title": "陰影礼賛",
+                "author": "谷崎潤一郎",
+                "language": "日本語",
+                "note": "青空文庫",
+                "noteUrl": "https://www.aozora.gr.jp/cards/001383/files/56642_59575.html"
+            },
+            {
+                "title": "精神分析入門",
+                "author": "フロイト"
+            }
+        ]
+    },
+    {
+        "id": "modern",
+        "name": "読み物（現代）",
+        "entries": [
+            {
+                "field": "小説",
+                "title": "地下室の手記",
+                "author": "ドストエフスキー",
+                "year": "1864.0",
+                "language": "日本語"
+            },
+            {
+                "title": "金閣寺",
+                "author": "三島 由紀夫",
+                "year": "1956.0",
+                "language": "日本語"
+            },
+            {
+                "title": "仮面の告白",
+                "author": "三島 由紀夫",
+                "year": "1949.0",
+                "language": "日本語"
+            },
+            {
+                "title": "潮騒",
+                "author": "三島 由紀夫",
+                "year": "1954.0",
+                "language": "日本語"
+            },
+            {
+                "title": "逃亡派",
+                "author": "オルガ トカルチュク",
+                "year": "2014.0",
+                "language": "日本語",
+                "note": "白水社"
+            },
+            {
+                "title": "マレー蘭印紀行",
+                "author": "金子光晴",
+                "year": "1940.0",
+                "language": "日本語"
+            },
+            {
+                "title": "深夜特急",
+                "author": "沢木耕太郎",
+                "language": "日本語"
+            },
+            {
+                "title": "夜と霧",
+                "recommended": true,
+                "author": "ヴィクトール・E・フランクル\n池田 香代子",
+                "year": "1947.0",
+                "language": "日本語",
+                "note": "みすず書房"
+            },
+            {
+                "title": "毎日が日曜日",
+                "author": "城山 三郎",
+                "year": "1979.0",
+                "language": "日本語",
+                "note": "新潮文庫"
+            },
+            {
+                "title": "空の城",
+                "author": "松本 清張",
+                "year": "1982.0",
+                "language": "日本語",
+                "note": "文春文庫"
+            },
+            {
+                "title": "商社審査部25時: 知られざる戦士たち",
+                "author": "高任 和夫",
+                "year": "2005.0",
+                "language": "日本語",
+                "note": "講談社文庫"
+            },
+            {
+                "title": "不毛地帯",
+                "author": "山崎 豊子",
+                "year": "2009.0",
+                "language": "日本語",
+                "note": "新潮文庫"
+            },
+            {
+                "title": "エネルギー",
+                "author": "黒木 亮",
+                "year": "2013.0",
+                "language": "日本語",
+                "note": "角川文庫"
+            },
+            {
+                "field": "経済学",
+                "title": "マルクス　資本論　シリーズ世界の思想",
+                "author": "佐々木 隆治",
+                "year": "2018.0",
+                "language": "日本語",
+                "note": "角川選書"
+            },
+            {
+                "field": "脳科学",
+                "title": "「気の持ちよう」の脳科学",
+                "author": "毛内　拡",
+                "year": "2022.0",
+                "language": "日本語",
+                "note": "ちくまプリマー新書"
+            },
+            {
+                "title": "脳と人工知能をつないだら、人間の能力はどこまで拡張できるのか 脳AI融合の最前線",
+                "author": "紺野 大地\n池谷 裕二",
+                "year": "2021.0",
+                "language": "日本語",
+                "note": "講談社"
+            },
+            {
+                "title": "夢を叶えるために脳はある 「私という現象」、高校生と脳を語り尽くす",
+                "author": "池谷 裕二",
+                "year": "2024.0",
+                "language": "日本語",
+                "note": "講談社"
+            },
+            {
+                "title": "クオリア入門―心が脳を感じるとき",
+                "author": "茂木 健一郎",
+                "year": "2006.0",
+                "language": "日本語",
+                "note": "ちくま学芸文庫"
+            },
+            {
+                "field": "心理学",
+                "title": "無意識の構造",
+                "author": "河合 隼雄",
+                "year": "1977.0",
+                "language": "日本語",
+                "note": "中公新書"
+            },
+            {
+                "title": "ユング派カウンセリング入門",
+                "author": "大住 誠",
+                "year": "2003.0",
+                "language": "日本語",
+                "note": "ちくま新書"
+            },
+            {
+                "title": "考えることの科学: 推論の認知心理学への招待",
+                "author": "市川 伸一",
+                "year": "1997.0",
+                "language": "日本語",
+                "note": "中公新書"
+            },
+            {
+                "title": "ペルソナ 脳に潜む闇",
+                "author": "中野 信子",
+                "year": "2020.0",
+                "language": "日本語",
+                "note": "講談社現代新書"
+            },
+            {
+                "title": "「自傷的自己愛」の精神分析",
+                "author": "斎藤 環",
+                "year": "2022.0",
+                "language": "日本語",
+                "note": "角川新書"
+            },
+            {
+                "title": "不合理 誰もがまぬがれない思考の罠100",
+                "author": "スチュアート・サザーランド\n伊藤和子\n杉浦茂樹",
+                "year": "2013.0",
+                "language": "日本語",
+                "note": "CCCメディアハウス"
+            },
+            {
+                "field": "哲学",
+                "title": "これがニーチェだ",
+                "author": "永井均",
+                "year": "1998.0",
+                "language": "日本語",
+                "note": "ちくま新書"
+            },
+            {
+                "title": "これが現象学だ",
+                "author": "谷 徹",
+                "year": "2002.0",
+                "language": "日本語",
+                "note": "講談社現代新書"
+            },
+            {
+                "title": "入門 老荘思想",
+                "author": "湯浅 邦弘",
+                "year": "2014.0",
+                "language": "日本語",
+                "note": "ちくま新書"
+            },
+            {
+                "title": "現代思想入門",
+                "author": "千葉雅也",
+                "year": "2022.0",
+                "language": "日本語",
+                "note": "講談社現代新書"
+            },
+            {
+                "title": "ハイデガー『存在と時間』入門",
+                "author": "轟 孝夫",
+                "year": "2017.0",
+                "language": "日本語",
+                "note": "講談社現代新書"
+            },
+            {
+                "title": "カント入門",
+                "author": "石川 文康",
+                "year": "1995.0",
+                "language": "日本語",
+                "note": "ちくま新書"
+            },
+            {
+                "title": "デカルト入門",
+                "author": "小林 道夫",
+                "year": "2006.0",
+                "language": "日本語",
+                "note": "ちくま新書"
+            },
+            {
+                "title": "友情を哲学する～七人の哲学者たちの友情観",
+                "author": "戸谷 洋志",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "光文社新書"
+            },
+            {
+                "title": "会話を哲学する コミュニケーションとマニピュレーション",
+                "author": "三木 那由他",
+                "year": "2022.0",
+                "language": "日本語",
+                "note": "光文新書"
+            },
+            {
+                "title": "公共哲学入門: 自由と複数性のある社会のために",
+                "author": "齋藤 純一\n谷澤 正嗣",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "NHKブックス"
+            },
+            {
+                "title": "科学哲学への招待",
+                "author": "野家啓一",
+                "year": "2015.0",
+                "language": "日本語",
+                "note": "ちくま学芸文庫"
+            },
+            {
+                "title": "言語哲学がはじまる",
+                "author": "野矢 茂樹",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "岩波新書"
+            },
+            {
+                "title": "分析哲学講義",
+                "author": "青山 拓央",
+                "year": "2012.0",
+                "language": "日本語",
+                "note": "ちくま新書"
+            },
+            {
+                "title": "アメリカ言語哲学入門",
+                "author": "冨田 恭彦",
+                "year": "2007.0",
+                "language": "日本語",
+                "note": "ちくま学芸文庫"
+            },
+            {
+                "title": "クリプキ　言葉は意味をもてるか",
+                "author": "飯田 隆",
+                "year": "2004.0",
+                "language": "日本語",
+                "note": "NHK出版"
+            },
+            {
+                "field": "人工知能",
+                "title": "Understanding computers and cognition : a new foundation for design",
+                "author": "Terry Winograd\nFernando Flores",
+                "year": "1986.0",
+                "language": "英語"
+            },
+            {
+                "field": "サイバネティクス",
+                "title": "The Human Use Of Human Being: Cybernetics And Society.",
+                "author": "Norbert Wiener",
+                "year": "1988.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "field": "デザイン",
+                "title": "ノンデザイナーズ・デザインブック",
+                "recommended": true,
+                "author": "Robin Williams",
+                "year": "2016.0",
+                "language": "日本語",
+                "note": "マイナビ"
+            },
+            {
+                "title": "最強構図 知ってたらデザインうまくなる。",
+                "author": "ingectar-e",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "ソシム"
+            },
+            {
+                "field": "数理科学",
+                "title": "Why information grows: The Evolution of Order, from Atoms to Economies.",
+                "author": "Cesar Hidalgo",
+                "year": "2015.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "光の量子コンピューター",
+                "author": "古澤 明",
+                "year": "2019.0",
+                "language": "日本語",
+                "note": "インターナショナル新書"
+            },
+            {
+                "title": "世界は「関係」でできている: 美しくも過激な量子論",
+                "author": "カルロ・ロヴェッリ\n冨永 星",
+                "year": "2021.0",
+                "language": "日本語",
+                "note": "NHK出版"
+            },
+            {
+                "title": "How to Solve It : A New Aspect of Mathematical Method",
+                "author": "George Polya",
+                "year": "2004.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "The laws of simplicity",
+                "author": "John Maeda",
+                "year": "2006.0",
+                "language": "英語"
+            },
+            {
+                "field": "研究お役立ち",
+                "title": "Science research writing : for native and non-native speakers of English",
+                "author": "Hilary Glasman-Dael",
+                "year": "2020.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "The Craft of Research",
+                "author": "Wayne C. Booth\nGregory G. Colomb\nJoseph M. Williams\nJoseph Bizup\nWilliam T. FitzGerald",
+                "year": "2024.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "研究者としてうまくやっていくには 組織の力を研究に活かす ",
+                "author": "長谷川 修司",
+                "year": "2015.0",
+                "language": "日本語",
+                "note": "講談社ブルーバックス"
+            },
+            {
+                "field": "エリアスタディーズ",
+                "title": "華僑・華人を知るための52章",
+                "author": "山下 清海",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "明石書店"
+            },
+            {
+                "title": "シンガポールを知るための65章 5版",
+                "author": "田村 慶子",
+                "year": "2021.0",
+                "language": "日本語",
+                "note": "明石書店"
+            },
+            {
+                "title": "台湾を知るための72章　2版",
+                "author": "赤松 美和子\n若松 大祐",
+                "year": "2022.0",
+                "language": "日本語",
+                "note": "明石書店"
+            },
+            {
+                "title": "マレーシアを知るための58章",
+                "author": "鳥居 高",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "明石書店"
+            },
+            {
+                "title": "東南アジアのイスラームを知るための64章",
+                "author": "久志本　裕子\n野中　葉",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "明石書店"
+            },
+            {
+                "title": "現代ベトナムを知るための63章 3版",
+                "author": "岩井 美佐紀",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "明石書店"
+            },
+            {
+                "title": "現代中国を知るための54章　７版",
+                "author": "藤野 彰",
+                "year": "2024.0",
+                "language": "日本語",
+                "note": "明石書店"
+            },
+            {
+                "field": "自己啓発本",
+                "title": "嫌われる勇気 自己啓発の源流「アドラー」の教え",
+                "author": "岸見 一郎\n古賀 史健",
+                "year": "2013.0",
+                "language": "日本語",
+                "note": "ダイヤモンド社"
+            },
+            {
+                "title": "幸せになる勇気 自己啓発の源流「アドラー」の教えII",
+                "author": "岸見 一郎\n古賀 史健",
+                "year": "2016.0",
+                "language": "日本語",
+                "note": "ダイヤモンド社"
+            },
+            {
+                "title": "欲望の見つけ方: お金・恋愛・キャリア",
+                "author": "Luke Burgis\n川添 節子",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "早川書房"
+            },
+            {
+                "title": "ゼロ・トゥ・ワン 君はゼロから何を生み出せるか",
+                "author": "ピーター・ティール\nブレイク・マスターズ\n瀧本 哲史\n関 美和",
+                "year": "2014.0",
+                "language": "日本語",
+                "note": "NHK出版"
+            },
+            {
+                "title": "頭のいい人が話す前に考えていること",
+                "author": "安達　裕哉",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "ダイヤモンド社"
+            },
+            {
+                "title": "発達障害、うつサバイバーのバク@精神科医が明かす 生きづらいがラクになる ゆるメンタル練習帳 そこそこ幸福に生きる40のコツ",
+                "author": "バク@精神科医",
+                "year": "2021.0",
+                "language": "日本語",
+                "note": "ダイヤモンド社"
+            },
+            {
+                "field": "ビジネス一般",
+                "title": "人を動かす",
+                "author": "D・カーネギー\n山口 博",
+                "language": "日本語"
+            },
+            {
+                "title": "小倉昌男 経営学",
+                "author": "小倉 昌男",
+                "year": "1999.0",
+                "language": "日本語",
+                "note": "日経BP"
+            },
+            {
+                "title": "リサーチ・リテラシーのすすめ 「社会調査」のウソ",
+                "author": "谷岡 一郎",
+                "year": "2000.0",
+                "language": "日本語",
+                "note": "文春新書"
+            },
+            {
+                "title": "ゼミナール経営学入門",
+                "author": "伊丹 敬之\n加護野 忠男",
+                "year": "2003.0",
+                "language": "日本語",
+                "note": "日経BPマーケティング"
+            },
+            {
+                "title": "ざっくり分かるファイナンス 経営センスを磨くための財務 ",
+                "author": "石野 雄一",
+                "year": "2007.0",
+                "language": "日本語",
+                "note": "光文新書"
+            },
+            {
+                "title": "丸紅",
+                "author": "副島智一\n岩谷昌樹\n野崎稚恵",
+                "year": "2008.0",
+                "language": "日本語",
+                "note": "出版文化社新書"
+            },
+            {
+                "title": "負けてたまるか! 若者のための仕事論",
+                "author": "丹羽宇一郎",
+                "year": "2010.0",
+                "language": "日本語",
+                "note": "朝日新書"
+            },
+            {
+                "title": "現代の金融入門",
+                "author": "池尾 和人",
+                "year": "2010.0",
+                "language": "日本語",
+                "note": "ちくま新書"
+            },
+            {
+                "title": "撃って出なきゃ 商社だもの",
+                "author": "守山　淳",
+                "year": "2011.0",
+                "language": "日本語",
+                "note": "毎日新聞社"
+            },
+            {
+                "title": "現代総合商社論: 三菱商事・ビジネスの創造と革新",
+                "author": "三菱商事",
+                "year": "2011.0",
+                "language": "日本語",
+                "note": "早稲田大学出版部"
+            },
+            {
+                "title": "ブルー・オーシャン戦略―――競争のない世界を創造する",
+                "author": "W・チャン・キム\nレネ・モボルニュ\n入山 章栄\n有賀 裕子",
+                "year": "2015.0",
+                "language": "日本語",
+                "note": "ダイヤモンド社"
+            },
+            {
+                "title": "マインド・コントロール",
+                "author": "岡田 尊司",
+                "year": "2016.0",
+                "language": "日本語",
+                "note": "文春新書"
+            },
+            {
+                "title": "THE MODEL（MarkeZine BOOKS） マーケティング・インサイドセールス・営業・カスタマーサクセスの共業プロセス",
+                "author": "福田 康隆",
+                "year": "2019.0",
+                "language": "日本語",
+                "note": "翔泳社"
+            },
+            {
+                "title": "プロダクトマネジメントのすべて 事業戦略・IT開発・UXデザイン・マーケティングからチーム・組織運営まで",
+                "author": "及川 卓也\n曽根原 春樹\n小城 久美子",
+                "year": "2021.0",
+                "language": "日本語",
+                "note": "翔泳社"
+            },
+            {
+                "title": "解像度を上げる――曖昧な思考を明晰にする「深さ・広さ・構造・時間」の４視点と行動法",
+                "author": "馬田隆明",
+                "year": "2022.0",
+                "language": "日本語",
+                "note": "英治出版"
+            },
+            {
+                "title": "ファンダメンタルズ×テクニカル マーケティング Webマーケティングの成果を最大化する83の方法",
+                "author": "木下 勝寿",
+                "year": "2022.0",
+                "language": "日本語",
+                "note": "実業之日本社"
+            },
+            {
+                "field": "コンサルタント",
+                "title": "意思決定のための「分析の技術」―最大の経営成果をあげる問題発見・解決の思考法",
+                "author": "後 正武",
+                "year": "1998.0",
+                "language": "日本語",
+                "note": "ダイヤモンド社"
+            },
+            {
+                "title": "考える技術・書く技術　問題解決力を伸ばすピラミッド原則",
+                "author": "バーバラ・ミント\n山崎　康司",
+                "year": "1999.0",
+                "language": "日本語",
+                "note": "ダイヤモンド社"
+            },
+            {
+                "title": "企業参謀 - 戦略的思考とは何か",
+                "author": "大前 研一",
+                "year": "1999.0",
+                "language": "日本語",
+                "note": "プレジデント社"
+            },
+            {
+                "title": "ロジカル・シンキング",
+                "author": "照屋 華子\n岡田 恵子",
+                "year": "2001.0",
+                "language": "日本語",
+                "note": "東洋経済新報社"
+            },
+            {
+                "title": "問題解決プロフェッショナル「構想力と分析力」",
+                "author": "齋藤 嘉則",
+                "year": "2001.0",
+                "language": "日本語",
+                "note": "ダイヤモンド社"
+            },
+            {
+                "title": "上達の法則 効率のよい努力を科学する",
+                "author": "岡本 浩一",
+                "year": "2002.0",
+                "language": "日本語",
+                "note": "PHP新書"
+            },
+            {
+                "title": "BCG戦略コンセプト",
+                "author": "水越 豊",
+                "year": "2003.0",
+                "language": "日本語",
+                "note": "ダイヤモンド社"
+            },
+            {
+                "title": "仮説思考 BCG流 問題発見・解決の発想法",
+                "author": "内田 和成",
+                "year": "2006.0",
+                "language": "日本語",
+                "note": "東洋経済新報社"
+            },
+            {
+                "title": "論点思考",
+                "author": "内田 和成",
+                "year": "2010.0",
+                "language": "日本語",
+                "note": "東洋経済新報社"
+            },
+            {
+                "title": "問題解決プロフェッショナル―思考と技術",
+                "author": "齋藤 嘉則",
+                "year": "2010.0",
+                "language": "日本語",
+                "note": "ダイヤモンド社"
+            },
+            {
+                "title": "外資系コンサルのスライド作成術―図解表現23のテクニック",
+                "author": "山口 周",
+                "year": "2012.0",
+                "language": "日本語",
+                "note": "東洋経済新報社"
+            },
+            {
+                "title": "コンサル一年目が学ぶこと 新人・就活生からベテラン社員まで一生役立つ究極のベーシックスキル30選",
+                "author": "大石 哲之",
+                "year": "2014.0",
+                "language": "日本語",
+                "note": "ディスカヴァー・トゥエンティワン\n"
+            },
+            {
+                "title": "外事系金融のExcel作成術",
+                "author": "慎泰俊",
+                "year": "2014.0",
+                "language": "日本語",
+                "note": "東洋経済新報社"
+            },
+            {
+                "title": "決定版 戦略プロフェッショナル 戦略独創経営を拓く",
+                "author": "三枝 匡",
+                "year": "2022.0",
+                "language": "日本語",
+                "note": "KADOKAWA"
+            },
+            {
+                "field": "その他",
+                "title": "Escape from Freedom",
+                "author": "Erich Fromm",
+                "language": "英語"
+            },
+            {
+                "title": "「甘え」の構造",
+                "author": "土居 健郎",
+                "year": "1971.0",
+                "language": "日本語"
+            },
+            {
+                "title": "日本的霊性",
+                "author": "鈴木大拙",
+                "year": "1972.0",
+                "language": "日本語",
+                "note": "岩波文庫"
+            },
+            {
+                "title": "日本語の作文技術",
+                "author": "本多 勝一",
+                "year": "1976.0",
+                "language": "日本語"
+            },
+            {
+                "title": "思考の整理学",
+                "author": "外山 滋比古",
+                "year": "1986.0",
+                "language": "日本語",
+                "note": "ちくま文庫"
+            },
+            {
+                "title": "台湾: 四百年の歴史と展望",
+                "author": "伊藤 潔",
+                "year": "1993.0",
+                "language": "日本語",
+                "note": "中公新書"
+            },
+            {
+                "title": "齟齬の誘惑",
+                "author": "蓮實 重彦",
+                "year": "1999.0",
+                "language": "日本語",
+                "note": "東京大学出版会"
+            },
+            {
+                "title": "バカの壁",
+                "author": "養老 孟司",
+                "year": "2003.0",
+                "language": "日本語",
+                "note": "新潮新書"
+            },
+            {
+                "title": "春宵十話",
+                "author": "岡 潔",
+                "year": "2006.0",
+                "language": "日本語",
+                "note": "光文社文庫"
+            },
+            {
+                "title": "難解な本を読む技術",
+                "author": "高田 明典",
+                "year": "2009.0",
+                "language": "日本語",
+                "note": "光文社新書"
+            },
+            {
+                "title": "Moralizing technology : understanding and designing the morality of things",
+                "author": "Peter-Paul Verbeek",
+                "year": "2011.0",
+                "language": "英語",
+                "note": "NTU Lib Online"
+            },
+            {
+                "title": "暇と退屈の倫理学",
+                "author": "國分 功一郎",
+                "year": "2011.0",
+                "language": "日本語",
+                "note": "新潮文庫"
+            },
+            {
+                "title": "文庫　銃・病原菌・鉄　1万3000年にわたる人類史の謎",
+                "author": "ジャレド・ダイアモンド\n倉骨彰",
+                "year": "2012.0",
+                "language": "日本語",
+                "note": "草思社文庫"
+            },
+            {
+                "title": "「肌色」の憂鬱 - 近代日本の人種体験",
+                "author": "眞嶋 亜有",
+                "year": "2014.0",
+                "language": "日本語",
+                "note": "中央公論新社"
+            },
+            {
+                "title": "孤独の科学",
+                "author": "ジョン・T・カシオポ\nウィリアム・パトリック\n柴田 裕之",
+                "year": "2018.0",
+                "language": "日本語",
+                "note": "河出書房新社"
+            },
+            {
+                "title": "数学する人生",
+                "author": "岡 潔",
+                "year": "2019.0",
+                "language": "日本語",
+                "note": "新潮文庫"
+            },
+            {
+                "title": "新記号論　脳とメディアが出会う時",
+                "author": "石田 英敬\n東 浩紀",
+                "year": "2019.0",
+                "language": "日本語",
+                "note": "ゲンロン"
+            },
+            {
+                "title": "インド人の論理学 問答法から帰納法へ",
+                "author": "桂 紹隆",
+                "year": "2021.0",
+                "language": "日本語",
+                "note": "法蔵館文庫"
+            },
+            {
+                "title": "インド残酷物語 世界一たくましい民",
+                "author": "池亀 彩",
+                "year": "2021.0",
+                "language": "日本語",
+                "note": "集英社新書"
+            },
+            {
+                "title": "グランゼコールの教科書 フランスのエリートが習得する最高峰の知性",
+                "author": "ジャン=フランソワ・ブラウンスタン\nベルナール・ファン\n木村 高子\n広野 和美\n岩澤 雅利",
+                "year": "2022.0",
+                "language": "日本語",
+                "note": "プレジデント社"
+            },
+            {
+                "title": "忘れる読書",
+                "author": "落合 陽一",
+                "year": "2022.0",
+                "language": "日本語",
+                "note": "PHP新書"
+            },
+            {
+                "title": "何もない空間が価値を生む AI時代の哲学",
+                "author": "アイリス・チュウ\nオードリー・タン",
+                "year": "2022.0",
+                "language": "日本語",
+                "note": "文藝春秋"
+            },
+            {
+                "title": "言語の本質-ことばはどう生まれ、進化したか",
+                "author": "今井 むつみ\n秋田 喜美",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "中公新書"
+            },
+            {
+                "title": "会話の科学 あなたはなぜ「え?」と言ってしまうのか",
+                "author": "ニック・エンフィールド\n夏目 大",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "文藝春秋"
+            },
+            {
+                "title": "思考の技術論: 自分の頭で「正しく考える」",
+                "author": "鹿島 茂",
+                "year": "2023.0",
+                "language": "日本語",
+                "note": "平凡社"
+            }
+        ]
+    }
+]

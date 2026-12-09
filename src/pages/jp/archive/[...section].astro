@@ -18,6 +18,6 @@ const { destination, Page, entry } = Astro.props;
     <PageRedirect destination={destination} />
 ) : (
     <JapanesePage section={Astro.params.section} archived>
-        <Page entry={entry} />
+        <Page entry={entry} archived />
     </JapanesePage>
 )}

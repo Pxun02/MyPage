@@ -1,4 +1,12 @@
-<button id="scrollToTopBtn" type="button" aria-label="ページの先頭へ戻る">
+---
+interface Props {
+    lang?: 'ja' | 'en';
+}
+
+const { lang = 'ja' } = Astro.props;
+---
+
+<button id="scrollToTopBtn" type="button" aria-label={lang === 'en' ? 'Back to top' : 'ページの先頭へ戻る'}>
     <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
 </button>
 

@@ -1,0 +1,46 @@
+---
+import SiteNavigation from './jp/SiteNavigation.astro';
+
+interface Props {
+    lang?: 'ja' | 'en';
+    showLanguage?: boolean;
+}
+
+const { lang = 'ja', showLanguage = false } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const english = lang === 'en';
+---
+
+<header class="ribbon">
+    <div class="menu-line">
+        {showLanguage && (
+            <nav class="language-select" aria-label={english ? 'Language' : '言語切替'}>
+                {english
+                    ? <><a href={`${base}/jp/`} lang="ja" hreflang="ja">日</a> / En</>
+                    : <>日 / <a href={`${base}/en/`} lang="en" hreflang="en">En</a></>}
+            </nav>
+        )}
+        <p class="blog-title">
+            <a href={`${base}/${english ? 'en' : 'jp'}/`}>{english ? "Shawn's Page" : 'Shawnの徒然'}</a>
+        </p>
+    </div>
+    {!english && <SiteNavigation />}
+</header>
+
+<style>
+    .ribbon .blog-title {
+        margin: 0;
+        color: var(--text-primary);
+        font: 600 0.95rem/1.5 system-ui, -apple-system, "Hiragino Sans", "Yu Gothic", sans-serif;
+        letter-spacing: -0.01em;
+    }
+
+    .ribbon .blog-title a {
+        color: inherit;
+        -webkit-text-fill-color: currentColor;
+    }
+
+    .ribbon .blog-title a:hover {
+        color: var(--accent);
+    }
+</style>

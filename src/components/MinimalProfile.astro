@@ -1,0 +1,370 @@
+---
+import '../styles/global.css';
+import ResearchInterests from './ResearchInterests.astro';
+import SiteHeader from './SiteHeader.astro';
+import ScrollToTop from './jp/ScrollToTop.astro';
+
+interface Props {
+    lang?: 'ja' | 'en';
+}
+
+interface TimelineEntry {
+    title: string;
+    period: string;
+    affiliation: string;
+    note?: string;
+    supervisorLabel?: string;
+}
+
+const { lang = 'ja' } = Astro.props;
+const english = lang === 'en';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const supervisor = 'https://scholar.google.com/citations?user=neaUULMAAAAJ&hl=en';
+
+const profiles = [
+    { label: 'X', href: english ? 'https://x.com/hsunPng' : 'https://x.com/hsun_sghk', icon: 'fab fa-x-twitter', monochrome: true },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/shunya-hirashima-612701204', icon: 'fab fa-linkedin' },
+    { label: 'GitHub', href: 'https://github.com/Pxun02', icon: 'fab fa-github', monochrome: true },
+    { label: 'ORCID', href: 'https://orcid.org/0009-0000-3072-3814', icon: 'fa-brands fa-orcid' },
+    { label: 'Google Scholar', href: 'https://scholar.google.com/citations?hl=en&user=NPdN6OAAAAAJ', icon: 'fa-solid fa-graduation-cap' },
+];
+
+const university = english
+    ? 'Nanyang Technological University (NTU), Singapore'
+    : 'Nanyang Technological University (NTU), シンガポール';
+const education: TimelineEntry[] = [
+    {
+        title: 'PhD (Mathematical Sciences)',
+        period: english ? 'Aug 2025 -' : '2025年8月 -',
+        affiliation: university,
+        supervisorLabel: english ? 'Supervisor:' : '指導教官:',
+    },
+    {
+        title: english ? 'Bachelor of Computing' : '学士 (Computing)',
+        period: english ? 'Aug 2021 - May 2025' : '2021年8月 - 2025年5月',
+        affiliation: university,
+        note: english ? undefined : '専攻：コンピュータサイエンス',
+        supervisorLabel: english ? 'Supervisor:' : 'FYP指導教官:',
+    },
+    {
+        title: english ? 'Term-Time Exchange' : '交換留学',
+        period: english ? 'Jan 2024 - May 2024' : '2024年1月 - 2024年5月',
+        affiliation: english
+            ? 'The Chinese University of Hong Kong (CUHK), Hong Kong'
+            : '香港中文大學 (CUHK), 香港',
+    },
+];
+const experiences: TimelineEntry[] = [
+    {
+        title: 'Panasonic R&D Center Singapore',
+        period: english ? 'Aug 2023 - Dec 2023' : '2023年8月 - 2023年12月',
+        affiliation: english ? 'R&D Engineer, Internship, Singapore' : 'R&Dエンジニア インターン(シンガポール）',
+        note: english
+            ? 'Carried out R&D for the control algorithm for Distributed Energy Resource Management Systems (DERMS)'
+            : 'DERMSの制御アルゴリズムのテストなど',
+    },
+    {
+        title: english ? 'michibiku' : 'ミチビク株式会社',
+        period: english ? 'May 2023 - Jul 2023' : '2023年5月 - 2023年7月',
+        affiliation: english ? 'R&D Engineer, Internship, Japan' : 'R&Dエンジニア インターン(日本)',
+        note: english ? 'Researched and developed generative AI solutions' : '生成AIの調査やプロンプト調整など',
+    },
+];
+const timeline = [
+    { id: 'education', title: english ? 'Education' : '学歴', entries: education },
+    { id: 'experiences', title: english ? 'Experiences' : '経歴', entries: experiences },
+];
+---
+
+<html lang={lang}>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+        <title>{english ? 'Profile | Shawn' : 'プロフィール | Shawn'}</title>
+    </head>
+    <body>
+        <SiteHeader lang={lang} showLanguage />
+        <div class="page">
+            <main>
+                <div class="intro">
+                    <h1>{english ? 'Hirashima Shunya' : '平島詢也'}</h1>
+                    {english ? (
+                        <>
+                            <p class="affiliation">PhD Student at School of Physical and Mathematical Sciences (<a href="https://www.ntu.edu.sg/spms">SPMS</a>), Nanyang Technological University (<a href="https://www.ntu.edu.sg">NTU</a>), Singapore</p>
+                            <p>I study collective dynamics at the intersection of complex systems, information theory, and artificial intelligence.</p>
+                        </>
+                    ) : (
+                        <p class="affiliation"><span lang="en">Nanyang Technological University (NTU)🇸🇬 PhD Student</span><br />所属: <span lang="en">School of Mathematical and Physical Sciences</span></p>
+                    )}
+                    <nav class="profile-links" aria-label={english ? 'External profiles' : '外部プロフィール'}>
+                        {profiles.map(({ label, href, icon, monochrome }) => (
+                            <a class:list={{ monochrome }} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}>
+                                <i class={icon} aria-hidden="true"></i>
+                            </a>
+                        ))}
+                    </nav>
+                </div>
+
+                <div class="profile-section research">
+                    <ResearchInterests lang={lang} />
+                </div>
+
+                {english && (
+                    <section class="profile-section" aria-labelledby="publications">
+                        <h2 id="publications">Publications</h2>
+                        <ul class="timeline" role="list">
+                            <li>
+                                <h3>Beyond Hyper-Rationality: Persona-Driven Heterogeneity in Networked Agent-Based Systems</h3>
+                                <p><strong>S. Hirashima</strong>, S. Hu, and K. H. Cheong</p>
+                                <p><em>IEEE Transactions on Network Science and Engineering</em>, 2026</p>
+                                <p>DOI: <a href="https://doi.org/10.1109/TNSE.2026.3742449">10.1109/TNSE.2026.3742449</a></p>
+                            </li>
+                        </ul>
+                    </section>
+                )}
+
+                {timeline.map(({ id, title, entries }) => (
+                    <section class="profile-section" aria-labelledby={id}>
+                        <details class="collapsible-mobile" open>
+                            <summary><h2 id={id}>{title}</h2></summary>
+                            <ul class="timeline" role="list">
+                                {entries.map((entry) => (
+                                    <li>
+                                        <div class="entry-header">
+                                            <h3>{entry.title}</h3>
+                                            <span class="date">{entry.period}</span>
+                                        </div>
+                                        <p>{entry.affiliation}</p>
+                                        {entry.note && <p>{entry.note}</p>}
+                                        {entry.supervisorLabel && <p>{entry.supervisorLabel} <a href={supervisor}>Prof Cheong Kang Hao</a></p>}
+                                    </li>
+                                ))}
+                            </ul>
+                        </details>
+                    </section>
+                ))}
+
+                <section class="profile-section" aria-labelledby="tidbits">
+                    <h2 id="tidbits">{english ? 'Misc' : '趣味など'}</h2>
+                    {english ? (
+                        <ul class="tidbits" role="list">
+                            <li>Hobbies: traveling✈️, foodie/cafe hopping 🍜☕️, exploring 🇸🇬🇲🇾</li>
+                            <li>Language: Japanese, English, (📖Mandarin, Cantonese)</li>
+                            <li>Fav Music: C-pop, J-pop</li>
+                        </ul>
+                    ) : (
+                        <ul class="tidbits" role="list">
+                            <li>よく聞く音楽: C-pop(香港や台湾), J-pop</li>
+                            <li>趣味: 🇸🇬🇲🇾探索、旅行(華人街中心)、<a href={`${base}/jp/beancurd/`}>豆花やローカルフードの食べ歩き</a></li>
+                            <li>朝型。娯楽よりかはカフェや飲み屋でゆったり話したい派です。</li>
+                        </ul>
+                    )}
+                </section>
+            </main>
+
+            <footer>
+                <ScrollToTop lang={lang} />
+                <div class="footer-content">
+                    <p>© 2026 Shawn</p>
+                </div>
+            </footer>
+        </div>
+    </body>
+</html>
+
+<script>
+    const desktop = window.matchMedia('(min-width: 769px)');
+    const profileDetails = document.querySelectorAll<HTMLDetailsElement>('details.collapsible-mobile');
+    const updateDetails = () => {
+        profileDetails.forEach((details) => {
+            details.open = desktop.matches;
+        });
+    };
+    desktop.addEventListener('change', updateDetails);
+    updateDetails();
+</script>
+
+<style>
+    html {
+        font-family: system-ui, -apple-system, "Hiragino Sans", "Yu Gothic", sans-serif;
+    }
+
+    body {
+        color: var(--text-primary);
+        font-family: inherit;
+        font-size: 1rem;
+        line-height: 1.65;
+    }
+
+    .page {
+        box-sizing: border-box;
+        max-width: var(--content-width);
+        margin-inline: auto;
+    }
+
+    main {
+        display: block;
+    }
+
+    .affiliation a,
+    .profile-section a {
+        color: var(--accent);
+        text-underline-offset: 0.24em;
+        text-decoration-thickness: 1px;
+        text-decoration-line: underline;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+    }
+
+    .entry-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0.25rem 1rem;
+        justify-content: space-between;
+    }
+
+    .affiliation,
+    .date,
+    .timeline p {
+        color: var(--text-secondary);
+    }
+
+    .intro {
+        padding: clamp(2rem, 6vw, 3.75rem) 0 2.5rem;
+    }
+
+    h1 {
+        background: none;
+        -webkit-text-fill-color: currentColor;
+        margin: 0;
+        font-size: clamp(1.875rem, 5vw, 2.5rem);
+        line-height: 1.2;
+    }
+
+    .affiliation {
+        margin: 0.85rem 0 0;
+    }
+
+    .profile-links {
+        margin-top: 1rem;
+    }
+
+    .profile-links .monochrome {
+        color: var(--text-primary);
+    }
+
+    .profile-section,
+    footer {
+        border-top: 1px solid var(--border);
+        padding: 1.35rem 0 2rem;
+    }
+
+    .profile-section,
+    .research :global(section) {
+        margin-bottom: 0;
+    }
+
+    h2,
+    .research :global(h2) {
+        margin: 0 0 0.85rem;
+        font-size: 1.05rem;
+        font-weight: 650;
+        color: inherit;
+        letter-spacing: normal;
+        border: 0;
+        padding: 0;
+        background: none;
+    }
+
+    summary h2 {
+        margin: 0;
+    }
+
+    h3,
+    .research :global(h3) {
+        margin: 0;
+        font-size: 0.9375rem;
+        font-weight: 650;
+    }
+
+    .research :global(.research-group) {
+        display: grid;
+        grid-template-columns: var(--research-label-width, 6rem) minmax(0, 1fr);
+        gap: 0.25rem 1rem;
+        align-items: baseline;
+    }
+
+    .research:lang(en) {
+        --research-label-width: 11rem;
+    }
+
+    .research :global(.research-group + .research-group) {
+        margin-top: 0.75rem;
+    }
+
+    .research :global(.research-tags-container) {
+        margin: 0;
+    }
+
+    .research :global(.research-tag) {
+        background: var(--accent-light);
+        border-color: #d5dfd5;
+        color: var(--accent);
+    }
+
+    .timeline {
+        margin: 0.85rem 0 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .timeline li {
+        margin-bottom: 0;
+    }
+
+    .timeline li + li {
+        margin-top: 1.2rem;
+    }
+
+    .timeline p {
+        margin: 0.15rem 0 0;
+        font-size: 0.875rem;
+    }
+
+    .date {
+        font-size: 0.8125rem;
+        font-variant-numeric: tabular-nums;
+    }
+
+    .tidbits {
+        list-style: none;
+        padding: 0;
+    }
+
+    .footer-content p {
+        margin: 0;
+    }
+
+    @media (max-width: 36rem) {
+        .affiliation {
+            font-size: 0.9375rem;
+        }
+
+        .research :global(.research-group) {
+            grid-template-columns: minmax(0, 1fr);
+        }
+
+        .entry-header {
+            align-items: flex-start;
+            flex-direction: column;
+            gap: 0.15rem;
+        }
+    }
+</style>

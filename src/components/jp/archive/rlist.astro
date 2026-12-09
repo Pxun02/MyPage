@@ -1,7 +1,17 @@
 ---
 import '../../../styles/blog.css';
+import FloatingContents from '../../FloatingContents.astro';
 import Head from '../../../components/jp/Head.astro';
 import Header from '../../../components/jp/Header.astro';
+import ReadingList from '../ReadingList.astro';
+import categories from '../../../jsons/reading-list.json';
+
+const { archived = false } = Astro.props;
+const contents = [
+    { id: 'reading-overview', label: '概要・留意点' },
+    { id: 'reading-list', label: 'リスト' },
+    ...categories.map(({ id, name }) => ({ id: `reading-${id}`, label: name })),
+];
 ---
 
 <html lang="ja">
@@ -15,7 +25,7 @@ import Header from '../../../components/jp/Header.astro';
 
 		<main>
 			<article>
-				<h2>概要・留意点</h2>
+				<h2 id="reading-overview">概要・留意点</h2>
                 <ul>
                     <li>学部時代にブックマークをした/購入した本や資料についてまとめた。</li>
                     <li>全ての本を読んだわけではない。また、全ての本がおすすめかと問われるとそうでもない。</li>
@@ -33,8 +43,8 @@ import Header from '../../../components/jp/Header.astro';
                     <li>特におすすめできる本は赤字で書名を示している。</li>
                     <li>なお、NTU Lib Onlineと示した書籍は、NTUのライセンスでオンラインで読める本である。</li>
                 </ul>
-                <h2>リスト</h2>
-                <iframe class="gsheet"
+                <h2 id="reading-list">リスト</h2>
+                {archived ? <iframe class="gsheet"
 				src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRBW34Xg-vHxT41naDhYwpe507AVtkYEADpKrO45Z0SarBK6tUTyNkflo6eeLsV6m-ipXrZhxltuHEe/pubhtml?widget=true&amp;headers=false"
                 width="800"
                 height="1000"
@@ -43,12 +53,14 @@ import Header from '../../../components/jp/Header.astro';
                 allowfullscreen
                 loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"
-                />
+                /> : <ReadingList />}
 			</article>
 		</main>
 	</body>
 	<footer>
-    <button id="scrollToTopBtn" aria-label="Scroll to top"><i class="fa-solid fa-chevron-up"></i></button>
+		{archived
+			? <button id="scrollToTopBtn" aria-label="Scroll to top"><i class="fa-solid fa-chevron-up"></i></button>
+			: <FloatingContents entries={contents} />}
         <hr class="footer-line">
 		<div class="footer-content"> <p>© 2026 Shawn</p></div>
 	</footer>

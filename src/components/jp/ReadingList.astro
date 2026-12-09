@@ -1,0 +1,124 @@
+---
+import categories from '../../jsons/reading-list.json';
+---
+
+<nav aria-label="リーディングリストの分類">
+    <ul class="categories" role="list">
+        {categories.map(({ id, name }) => (
+            <li><a href={`#reading-${id}`}>{name}</a></li>
+        ))}
+    </ul>
+</nav>
+
+{categories.map(({ id, name, entries }) => (
+    <section class="category" aria-labelledby={`reading-${id}`}>
+        <h3 id={`reading-${id}`}>{name}</h3>
+        <ul class="entries" role="list">
+            {entries.map(({ field, title, author, year, language, note, noteUrl, recommended }) => {
+                const publicationYear = year?.replace(/^(-?\d+)\.0+$/, '$1');
+                const publication = [author, publicationYear, language].filter(Boolean).join(' · ');
+                return (
+                    <li class="entry">
+                        <div>
+                            {field && <p class="field">{field}</p>}
+                            <h4 class:list={['title', { recommended }]}>
+                                {title}
+                                {recommended && <span class="visually-hidden">（おすすめ）</span>}
+                            </h4>
+                        </div>
+                        {(publication || note) && (
+                            <div class="details">
+                                {publication && <p class="publication">{publication}</p>}
+                                {note && <p class="note">{noteUrl ? <a href={noteUrl}>{note}</a> : note}</p>}
+                            </div>
+                        )}
+                    </li>
+                );
+            })}
+        </ul>
+    </section>
+))}
+
+<style>
+    .categories,
+    .entries {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .categories {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem 1.25rem;
+    }
+
+    .categories li,
+    .entry {
+        margin: 0;
+    }
+
+    .categories a,
+    .note a {
+        text-decoration: underline;
+        text-underline-offset: 0.2em;
+    }
+
+    .category {
+        margin: 2.25rem 0 0;
+    }
+
+    .category h3 {
+        margin: 0 0 0.6rem;
+        font-size: 1.15rem;
+        scroll-margin-top: 1rem;
+    }
+
+    .entry {
+        display: grid;
+        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+        gap: 0.3rem 1.25rem;
+        align-items: start;
+        border-top: 1px solid var(--border);
+        padding: 0.65rem 0;
+    }
+
+    .entries {
+        border-bottom: 1px solid var(--border);
+    }
+
+    .title {
+        margin: 0;
+        color: var(--text-primary);
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .title.recommended {
+        color: #973c35;
+    }
+
+    .field,
+    .publication,
+    .note {
+        margin: 0;
+        color: var(--text-secondary);
+        font-size: 0.875rem;
+        white-space: pre-line;
+    }
+
+    .visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    @media (max-width: 40rem) {
+        .entry {
+            grid-template-columns: minmax(0, 1fr);
+        }
+    }
+</style>
