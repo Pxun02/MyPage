@@ -1,15 +1,15 @@
 ---
-import FloatingContents from '../../../components/FloatingContents.astro';
-import '../../../styles/blog.css';
-import shopsData from '../../../jsons/shop.json';
-import foodsData from '../../../jsons/food.json';
+import FloatingContents from '../../../../components/FloatingContents.astro';
+import '../../../../styles/blog.css';
+import shopsData from '../../../../jsons/shop.json';
+import foodsData from '../../../../jsons/food.json';
 import { Image } from 'astro:assets';
 import { basename } from 'path';
-import Head from '../../../components/jp/Head.astro';
-import Header from '../../../components/jp/Header.astro';
-import RankingPagination from '../../../components/RankingPagination.astro';
+import Head from '../../../../components/jp/Head.astro';
+import Header from '../../../../components/jp/Header.astro';
+import RankingPagination from '../../../../components/RankingPagination.astro';
 
-const allBeancurdImages = import.meta.glob('../../../images/beancurd_images/*.jpg', { eager: true });
+const allBeancurdImages = import.meta.glob('../../../../images/beancurd_images/*.jpg', { eager: true });
 
 const currentPage = parseInt(basename(Astro.url.pathname, '.astro'));
 
@@ -50,7 +50,7 @@ const shopsOnThisPage = shops.filter((shop) => shop.rank >= startingRank && shop
 							<h2>{shop.rank}位: {shop.store_name} @ {shop.place}</h2>
 							<h3>{shop.country_jp}</h3>
 							<ul class="imgs">
-								{shop.picture.map((imagePath) => { const img = (allBeancurdImages[`../../../images/${imagePath}`] as any)?.default; return <Image src={img} alt={`${shop.store_name} Image`} width="300" height="400" />; })}
+								{shop.picture.map((imagePath) => { const img = (allBeancurdImages[`../../../../images/${imagePath}`] as any)?.default; return <Image src={img} alt={`${shop.store_name} Image`} width="300" height="400" />; })}
 							</ul>
 							<ul>
 							{shop.foods_id.map((foodId) => {

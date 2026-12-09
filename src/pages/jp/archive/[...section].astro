@@ -1,0 +1,23 @@
+---
+import PageRedirect from '../../../components/jp/PageRedirect.astro';
+import JapanesePage from '../../../layouts/JapanesePage.astro';
+import { getJapanesePages } from '../../../lib/japanese-pages';
+
+export async function getStaticPaths() {
+    return [
+        ...await getJapanesePages(),
+        { params: { section: 'blog' }, props: { destination: '/jp/archive/blog/page-1/' } },
+    ];
+}
+
+const { destination, Page, entry } = Astro.props;
+---
+
+<!doctype html>
+{destination ? (
+    <PageRedirect destination={destination} />
+) : (
+    <JapanesePage section={Astro.params.section} archived>
+        <Page entry={entry} />
+    </JapanesePage>
+)}

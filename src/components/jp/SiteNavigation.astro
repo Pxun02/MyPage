@@ -1,9 +1,12 @@
 ---
 const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
-const currentPath = Astro.url.pathname.replace(/\/$/, '');
+const pathname = Astro.url.pathname.replace(/\/$/, '');
+const archivePath = `${basePath}/jp/archive`;
+const archived = pathname === archivePath || pathname.startsWith(`${archivePath}/`);
+const currentPath = archived ? `${basePath}/jp${pathname.slice(archivePath.length)}` : pathname;
 const items = [
     { label: 'プロフィール', path: '/jp', section: '/jp' },
-    { label: 'ブログ', path: '/jp/blog/page-1', section: '/jp/blog' },
+    { label: 'ブログ', path: archived ? '/jp/blog/page-1' : '/jp/blog', section: '/jp/blog' },
     { label: 'NTU TIPS', path: '/jp/ntu_tips', section: '/jp/ntu_tips' },
     { label: 'シンガポール生活TIPS', path: '/jp/tips', section: '/jp/tips' },
     { label: '南洋豆花探訪記', path: '/jp/beancurd', section: '/jp/beancurd' },

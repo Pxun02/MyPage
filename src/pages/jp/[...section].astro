@@ -1,0 +1,35 @@
+---
+import '../../styles/minimal.css';
+import PageRedirect from '../../components/jp/PageRedirect.astro';
+import JapanesePage from '../../layouts/JapanesePage.astro';
+import { getJapanesePages } from '../../lib/japanese-pages';
+
+export async function getStaticPaths() {
+    const existing = await getJapanesePages();
+    const paginatedBlog = existing.filter(({ params }) => /^blog\/page-\d+$/.test(params.section));
+    const sections = existing.filter(({ params }) => !/^blog\/page-\d+$/.test(params.section));
+
+    const redirects = [
+        { section: 'minimal', destination: '/jp/' },
+        { section: 'blog/minimal', destination: '/jp/blog/' },
+        ...paginatedBlog.map(({ params: { section } }) => ({ section, destination: '/jp/blog/' })),
+        ...sections.map(({ params: { section } }) => ({
+            section: `minimal/${section}`,
+            destination: `/jp/${section}/`,
+        })),
+    ].map(({ section, destination }) => ({ params: { section }, props: { destination } }));
+
+    return [...sections, ...redirects];
+}
+
+const { destination, Page, entry } = Astro.props;
+---
+
+<!doctype html>
+{destination ? (
+    <PageRedirect destination={destination} />
+) : (
+    <JapanesePage reading>
+        <Page entry={entry} />
+    </JapanesePage>
+)}

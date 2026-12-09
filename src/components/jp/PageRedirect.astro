@@ -1,0 +1,20 @@
+---
+interface Props {
+    destination: string;
+}
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = `${base}${Astro.props.destination}`;
+---
+
+<html lang="ja">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="robots" content="noindex" />
+        <meta http-equiv="refresh" content={`0; url=${href}`} />
+        <title>ページを移動しました</title>
+    </head>
+    <body>
+        <a href={href}>移動先を開く</a>
+    </body>
+</html>

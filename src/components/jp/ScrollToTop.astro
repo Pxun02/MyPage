@@ -1,0 +1,13 @@
+<button id="scrollToTopBtn" type="button" aria-label="ページの先頭へ戻る">
+    <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+</button>
+
+<script>
+    const button = document.querySelector<HTMLButtonElement>('#scrollToTopBtn');
+    if (button) {
+        const updateButton = () => button.classList.toggle('show', window.scrollY > 20);
+        window.addEventListener('scroll', updateButton, { passive: true });
+        button.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+        updateButton();
+    }
+</script>

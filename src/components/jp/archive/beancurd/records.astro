@@ -1,13 +1,13 @@
 ---
-import FloatingContents from '../../../components/FloatingContents.astro';
-import '../../../styles/blog.css';
-import shopsData from '../../../jsons/shop.json';
-import foodsData from '../../../jsons/food.json';
+import FloatingContents from '../../../../components/FloatingContents.astro';
+import '../../../../styles/blog.css';
+import shopsData from '../../../../jsons/shop.json';
+import foodsData from '../../../../jsons/food.json';
 import { Image } from 'astro:assets';
-import Head from '../../../components/jp/Head.astro';
-import Header from '../../../components/jp/Header.astro';
+import Head from '../../../../components/jp/Head.astro';
+import Header from '../../../../components/jp/Header.astro';
 
-const allBeancurdImages = import.meta.glob('../../../images/beancurd_images/*.jpg', { eager: true });
+const allBeancurdImages = import.meta.glob('../../../../images/beancurd_images/*.jpg', { eager: true });
 
 const shops = shopsData;
 const foods = foodsData;
@@ -40,7 +40,7 @@ const shopsOnThisPage = shops.filter((shop) => shop.rank === -1);
 							<h2>{shop.store_name} @ {shop.place}</h2>
 							<h3>{shop.country_jp}</h3>
 							<ul class="imgs">
-								{shop.picture.map((imagePath) => { const img = (allBeancurdImages[`../../../images/${imagePath}`] as any)?.default; return <Image src={img} alt={`${shop.store_name} Image`} width="300" height="400" />; })}
+								{shop.picture.map((imagePath) => { const img = (allBeancurdImages[`../../../../images/${imagePath}`] as any)?.default; return <Image src={img} alt={`${shop.store_name} Image`} width="300" height="400" />; })}
 							</ul>
 							<ul>
 							{shop.foods_id.map((foodId) => {

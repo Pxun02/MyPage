@@ -1,11 +1,11 @@
 ---
 import { getCollection } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
-import '../../../styles/blog.css';
+import '../../../../styles/blog.css';
 import { basename } from 'path';
-import Head from '../../../components/jp/Head.astro';
-import Header from '../../../components/jp/Header.astro';
-import BlogPagination from '../../../components/BlogPagination.astro';
+import Head from '../../../../components/jp/Head.astro';
+import Header from '../../../../components/jp/Header.astro';
+import BlogPagination from '../../../../components/BlogPagination.astro';
 
 let blogEntries: CollectionEntry<'blog'>[] = [];
 
@@ -24,7 +24,7 @@ const entriesOnThisPage = sortedBlogEntries.slice(starting, starting + entriesPe
 ---
 
 <html lang="ja">
-	<Head pageTitle=`ブログ | Home-1`/>
+	<Head pageTitle=`ブログ | Home-2`/>
 	<body>
 		<Header />
 		<header>

@@ -1,18 +1,18 @@
 ---
-import FloatingContents from '../../../components/FloatingContents.astro';
-import '../../../styles/blog.css';
-import foodsData from '../../../jsons/gohan_2023.json';
-import Head from '../../../components/jp/Head.astro';
-import Header from '../../../components/jp/Header.astro';
-import RankingPagination from '../../../components/RankingPagination.astro';
+import FloatingContents from '../../../../components/FloatingContents.astro';
+import '../../../../styles/blog.css';
+import foodsData from '../../../../jsons/gohan_2024.json';
+import Head from '../../../../components/jp/Head.astro';
+import Header from '../../../../components/jp/Header.astro';
+import RankingPagination from '../../../../components/RankingPagination.astro';
 import { Image } from 'astro:assets';
 
 const shops = foodsData;
-const allFoodImages = import.meta.glob('../../../images/food_images/*.jpg', { eager: true });
+const allFoodImages = import.meta.glob('../../../../images/food_images/*.jpg', { eager: true });
 ---
 
 <html lang="ja">
-	<Head pageTitle=`年別ご飯ランキング | 2023`/>
+	<Head pageTitle=`年別ご飯ランキング | 2024`/>
 	<body>
 		<Header />
 		<header>
@@ -20,13 +20,13 @@ const allFoodImages = import.meta.glob('../../../images/food_images/*.jpg', { ea
 			<nav>
 				<a href="/MyPage/jp/gohan"><i class="fa-solid fa-house"></i></a>
 			</nav>
-			<RankingPagination kind="gohan" current={2023} />
+			<RankingPagination kind="gohan" current={2024} />
 			  <hr class="header-line">
 		</header>
 
 		<main>
 			<article class="ranking-article">
-				<RankingPagination kind="gohan" current={2023} variant="selector" />
+				<RankingPagination kind="gohan" current={2024} variant="selector" />
 
 				<ul>
 					{shops.map((shop) => (
@@ -35,7 +35,7 @@ const allFoodImages = import.meta.glob('../../../images/food_images/*.jpg', { ea
 							<h3>{shop.country}</h3>
 							<h4>{shop.food_name}</h4>
 							<ul class="imgs">
-								{shop.picture.map((imagePath) => { const img = (allFoodImages[`../../../images/${imagePath}`] as any)?.default; return <Image src={img} alt={`${shop.store_name} Image`} width="300" height="400" />; })}
+								{shop.picture.map((imagePath) => { const img = (allFoodImages[`../../../../images/${imagePath}`] as any)?.default; return <Image src={img} alt={`${shop.store_name} Image`} width="300" height="400" />; })}
 							</ul>
 							<br />
 							<iframe
@@ -59,7 +59,7 @@ const allFoodImages = import.meta.glob('../../../images/food_images/*.jpg', { ea
 	</body>
 	<footer>
 		<FloatingContents entries={shops.map((shop) => ({ id: `shop-${shop.rank}`, label: `${shop.rank}位: ${shop.store_name} @ ${shop.location}` }))} />
-		<RankingPagination kind="gohan" current={2023} />
+        <RankingPagination kind="gohan" current={2024} />
 		<hr class="footer-line">
 		<div class="footer-content"> <p>© 2026 Shawn</p></div>
 	</footer>

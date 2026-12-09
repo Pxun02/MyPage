@@ -1,9 +1,9 @@
 ---
 import { getCollection } from 'astro:content';
-import '../../../styles/blog.css';
+import '../../../../styles/blog.css';
 import { basename } from 'path';
-import Head from '../../../components/jp/Head.astro';
-import Header from '../../../components/jp/Header.astro';
+import Head from '../../../../components/jp/Head.astro';
+import Header from '../../../../components/jp/Header.astro';
 
 export async function getStaticPaths() {
   const blogEntries = await getCollection('blog');

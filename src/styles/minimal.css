@@ -1,0 +1,123 @@
+:root {
+    background: #fbfaf7;
+}
+
+:root body {
+    --accent: #285548;
+    --accent-2: #526a60;
+    --accent-light: #edf0e8;
+    --text-primary: #262823;
+    --text-secondary: #61645b;
+    --border: #dedfd6;
+    --bg: #fbfaf7;
+    --bg-subtle: #f4f5ee;
+    --menu-bg: #dce7dc;
+    --menu-border: #b8cabb;
+    --content-width: 42rem;
+    background: var(--bg);
+}
+
+@media (min-width: 769px) {
+    :root body {
+        --content-width: 56rem;
+    }
+}
+
+body .ribbon {
+    border-image: none;
+    border-top-color: #a7b7ad;
+}
+
+:root body .ribbon .mobile-navigation > summary,
+:root body .contents-toggle {
+    background: var(--menu-bg);
+    border-color: var(--menu-border);
+    color: var(--accent);
+}
+
+:root body .ribbon .mobile-navigation .mobile-panel,
+:root body .contents-panel {
+    background: var(--bg);
+    border-color: var(--border);
+}
+
+body #scrollToTopBtn {
+    background: var(--accent);
+}
+
+body #scrollToTopBtn:hover {
+    background: #1f443a;
+}
+
+.minimal-reading > :is(header:not(.ribbon), main, footer, h1, p, #blog-content) {
+    max-width: var(--content-width);
+    margin-inline: auto;
+    overflow-wrap: anywhere;
+}
+
+.minimal-reading > header:not(.ribbon) {
+    padding-top: clamp(2rem, 6vw, 3.75rem);
+    padding-bottom: 0.5rem;
+}
+
+.minimal-reading > h1,
+.minimal-reading > header:not(.ribbon) h1 {
+    font-size: clamp(1.875rem, 5vw, 2.5rem);
+    line-height: 1.25;
+    color: var(--text-primary);
+    background: none;
+    -webkit-text-fill-color: currentColor;
+}
+
+.minimal-reading > main {
+    display: block;
+}
+
+.minimal-reading :is(main, #blog-content) h2 {
+    margin: 0 0 0.85rem;
+    padding: 0;
+    background: none;
+    border: 0;
+    color: var(--text-primary);
+    font-size: 1.05rem;
+    font-weight: 650;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+.minimal-reading :is(article, #blog-content) > h2 {
+    border-top: 1px solid var(--border);
+    padding-top: 0.9rem;
+    margin-top: 1.75rem;
+}
+
+.minimal-reading :is(article, #blog-content) > details {
+    border-bottom: 1px solid var(--border);
+    padding-block: 0.7rem;
+}
+
+.minimal-reading :is(article, #blog-content) > details > summary h2 {
+    margin: 0;
+}
+
+.minimal-reading article > details + h2,
+.minimal-reading :is(article, #blog-content) > h2:first-child {
+    border-top: 0;
+    padding-top: 0;
+}
+
+.minimal-reading .ranking-article > ul {
+    padding-left: 0;
+}
+
+.minimal-reading :is(main, #blog-content) :is(img, iframe, video) {
+    max-width: 100%;
+}
+
+.minimal-reading :is(main, #blog-content) img {
+    height: auto;
+}
+
+.minimal-reading .table-container {
+    overflow-x: auto;
+}

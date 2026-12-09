@@ -1,0 +1,185 @@
+---
+import { getCollection } from 'astro:content';
+import type { CollectionEntry } from 'astro:content';
+import '../../styles/blog.css';
+import Header from './Header.astro';
+import ScrollToTop from './ScrollToTop.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const entries = await getCollection('blog');
+entries.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+
+const entriesByYear = new Map<number, CollectionEntry<'blog'>[]>();
+for (const entry of entries) {
+    const year = entry.data.date.getUTCFullYear();
+    const yearEntries = entriesByYear.get(year) ?? [];
+    yearEntries.push(entry);
+    entriesByYear.set(year, yearEntries);
+}
+---
+
+<html lang="ja">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+        <title>ブログ | Shawn</title>
+    </head>
+    <body>
+        <Header />
+
+        <div class="page">
+            <main class="archive">
+                <div class="archive-header">
+                    <h1>ブログ</h1>
+                    <nav class="year-nav" aria-label="年別の記事一覧">
+                        {[...entriesByYear.keys()].map((year) => (
+                            <a href={`#year-${year}`}>{year}</a>
+                        ))}
+                    </nav>
+                </div>
+
+                {[...entriesByYear].map(([year, posts]) => (
+                    <section class="year" aria-labelledby={`year-${year}`}>
+                        <h2 id={`year-${year}`}>{year}</h2>
+                        <ul role="list">
+                            {posts.map((post) => {
+                                const date = post.data.date.toISOString().slice(0, 10);
+                                return (
+                                    <li class="post">
+                                        <a href={`${base}/jp/blog/${post.slug}/`}>{post.data.title}</a>
+                                        <time datetime={date}>{date.slice(5).replace('-', '.')}</time>
+                                    </li>
+                                );
+                            })}
+                        </ul>
+                    </section>
+                ))}
+            </main>
+            <footer>
+                <ScrollToTop />
+                <div class="footer-content">© 2026 Shawn</div>
+            </footer>
+        </div>
+    </body>
+</html>
+
+<style>
+    html {
+        font-family: system-ui, -apple-system, "Hiragino Sans", "Yu Gothic", sans-serif;
+    }
+
+    body {
+        font-family: inherit;
+        font-size: 1rem;
+        line-height: 1.65;
+    }
+
+    .page {
+        box-sizing: border-box;
+        max-width: var(--content-width);
+        margin-inline: auto;
+    }
+
+    .archive-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.25rem 1rem;
+    }
+
+    a {
+        color: var(--accent);
+        text-underline-offset: 0.24em;
+        text-decoration-thickness: 1px;
+    }
+
+    a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+    }
+
+    .archive {
+        display: block;
+        padding-top: clamp(2rem, 6vw, 3.75rem);
+    }
+
+    .archive-header {
+        margin-bottom: 2rem;
+    }
+
+    h1 {
+        background: none;
+        -webkit-text-fill-color: currentColor;
+        margin: 0;
+        font-size: clamp(1.875rem, 5vw, 2.5rem);
+        line-height: 1.2;
+    }
+
+    .year-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem 1rem;
+        font-size: 0.875rem;
+    }
+
+    .year-nav a {
+        text-decoration: underline;
+    }
+
+    .year {
+        margin-bottom: 0;
+    }
+
+    .year + .year {
+        margin-top: 2rem;
+    }
+
+    h2 {
+        margin: 0 0 0.35rem;
+        padding: 0.625rem 0 0;
+        background: none;
+        border: 0;
+        border-top: 1px solid var(--border);
+        color: var(--text-secondary);
+        font-size: 0.875rem;
+        font-weight: 650;
+        letter-spacing: normal;
+        scroll-margin-top: 1rem;
+    }
+
+    ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .post {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: baseline;
+        gap: 1rem;
+        margin: 0;
+    }
+
+    .post a {
+        box-sizing: border-box;
+        min-height: 44px;
+        padding-block: 0.625rem;
+        font-weight: 550;
+        overflow-wrap: anywhere;
+        text-decoration: none;
+    }
+
+    .post a:hover,
+    .post a:focus-visible {
+        text-decoration: underline;
+    }
+
+    time {
+        color: var(--text-secondary);
+        font-size: 0.8125rem;
+        font-variant-numeric: tabular-nums;
+    }
+</style>

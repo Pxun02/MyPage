@@ -1,0 +1,56 @@
+---
+interface Props {
+    section?: string;
+    archived?: boolean;
+    reading?: boolean;
+}
+
+const { section = '', archived = false, reading = false } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const jp = `${base}/jp`;
+const archive = `${jp}/archive`;
+const blogPage = /^blog\/page-\d+$/;
+
+function siteHref(href: string) {
+    const boundary = href.search(/[?#]/);
+    const pathname = (boundary < 0 ? href : href.slice(0, boundary)).replace(/\/$/, '');
+    const suffix = boundary < 0 ? '' : href.slice(boundary);
+    if (pathname === archive || pathname.startsWith(`${archive}/`)) return href;
+    if (pathname !== jp && !pathname.startsWith(`${jp}/`)) return href;
+
+    const path = pathname.slice(jp.length + 1);
+    if (!archived && blogPage.test(path)) return `${jp}/blog/${suffix}`;
+    const root = archived ? archive : jp;
+    return `${root}/${path ? `${path}/` : ''}${suffix}`;
+}
+
+// Translate navigation and dropdown destinations while keeping the archived content reusable.
+const page = await Astro.slots.render('default');
+const linkedPage = page.replace(
+    /(<a\b[^>]*?\shref="|<option\b[^>]*?\svalue=")([^"]+)"/g,
+    (_, attribute, href) => `${attribute}${siteHref(href)}"`,
+);
+const styledPage = reading
+    ? linkedPage.replace('<body>', '<body class="minimal-reading">')
+    : linkedPage;
+let output = styledPage;
+if (archived) {
+    const currentSection = blogPage.test(section) ? 'blog' : section;
+    const currentHref = `${jp}/${currentSection ? `${currentSection}/` : ''}`;
+    output = styledPage
+        .replace('</head>', '<meta name="robots" content="noindex" /></head>')
+        .replace('</footer>', `<a class="page-version-link" href="${currentHref}">現在のデザインを見る</a></footer>`);
+}
+---
+
+<Fragment set:html={output} />
+
+<style is:global>
+    .page-version-link {
+        display: inline-block;
+        margin-top: 0.65rem;
+        font-size: 0.85rem;
+        text-decoration: underline;
+        text-underline-offset: 0.24em;
+    }
+</style>
