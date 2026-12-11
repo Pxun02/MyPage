@@ -115,6 +115,12 @@ const timeline = [
                         <h2 id="publications">Publications</h2>
                         <ul class="timeline" role="list">
                             <li>
+                                <h3>Error propagation and repair in star networks of LLM agents</h3>
+                                <p><strong>S. Hirashima</strong>, S. Hu, and K. H. Cheong</p>
+                                <p><em>Chaos, Solitons &amp; Fractals</em>, 216, 119589, 2027</p>
+                                <p>DOI: <a href="https://doi.org/10.1016/j.chaos.2026.119589">10.1016/j.chaos.2026.119589</a></p>
+                            </li>
+                            <li>
                                 <h3>Beyond Hyper-Rationality: Persona-Driven Heterogeneity in Networked Agent-Based Systems</h3>
                                 <p><strong>S. Hirashima</strong>, S. Hu, and K. H. Cheong</p>
                                 <p><em>IEEE Transactions on Network Science and Engineering</em>, 2026</p>
@@ -124,26 +130,37 @@ const timeline = [
                     </section>
                 )}
 
-                {timeline.map(({ id, title, entries }) => (
-                    <section class="profile-section" aria-labelledby={id}>
-                        <details class="collapsible-mobile" open>
-                            <summary><h2 id={id}>{title}</h2></summary>
-                            <ul class="timeline" role="list">
-                                {entries.map((entry) => (
-                                    <li>
-                                        <div class="entry-header">
-                                            <h3>{entry.title}</h3>
-                                            <span class="date">{entry.period}</span>
-                                        </div>
-                                        <p>{entry.affiliation}</p>
-                                        {entry.note && <p>{entry.note}</p>}
-                                        {entry.supervisorLabel && <p>{entry.supervisorLabel} <a href={supervisor}>Prof Cheong Kang Hao</a></p>}
-                                    </li>
-                                ))}
-                            </ul>
-                        </details>
-                    </section>
-                ))}
+                {timeline.map(({ id, title, entries }) => {
+                    const heading = <h2 id={id}>{title}</h2>;
+                    const list = (
+                        <ul class="timeline" role="list">
+                            {entries.map((entry) => (
+                                <li>
+                                    <div class="entry-header">
+                                        <h3>{entry.title}</h3>
+                                        <span class="date">{entry.period}</span>
+                                    </div>
+                                    <p>{entry.affiliation}</p>
+                                    {entry.note && <p>{entry.note}</p>}
+                                    {entry.supervisorLabel && <p>{entry.supervisorLabel} <a href={supervisor}>Prof Cheong Kang Hao</a></p>}
+                                </li>
+                            ))}
+                        </ul>
+                    );
+
+                    return (
+                        <section class="profile-section" aria-labelledby={id}>
+                            {english ? (
+                                <>{heading}{list}</>
+                            ) : (
+                                <details class="collapsible-mobile" open>
+                                    <summary>{heading}</summary>
+                                    {list}
+                                </details>
+                            )}
+                        </section>
+                    );
+                })}
 
                 <section class="profile-section" aria-labelledby="tidbits">
                     <h2 id="tidbits">{english ? 'Misc' : '趣味など'}</h2>
@@ -174,15 +191,17 @@ const timeline = [
 </html>
 
 <script>
-    const desktop = window.matchMedia('(min-width: 769px)');
     const profileDetails = document.querySelectorAll<HTMLDetailsElement>('details.collapsible-mobile');
-    const updateDetails = () => {
-        profileDetails.forEach((details) => {
-            details.open = desktop.matches;
-        });
-    };
-    desktop.addEventListener('change', updateDetails);
-    updateDetails();
+    if (profileDetails.length) {
+        const desktop = window.matchMedia('(min-width: 769px)');
+        const updateDetails = () => {
+            profileDetails.forEach((details) => {
+                details.open = desktop.matches;
+            });
+        };
+        desktop.addEventListener('change', updateDetails);
+        updateDetails();
+    }
 </script>
 
 <style>
